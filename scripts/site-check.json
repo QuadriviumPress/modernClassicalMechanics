@@ -1,6 +1,7 @@
 {
   "search": {
-    "activities": true
+    "activities": true,
+    "sources": false
   },
   "maxWebBytes": 17000000,
   "maxExportBytes": 100000000

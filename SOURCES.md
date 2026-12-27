@@ -1,8 +1,8 @@
 # Sources and attribution
 
-Overall book license: **CC-BY-NC-4.0** (see [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md)).
+Overall book license: **CC-BY-NC-4.0** (see [`LICENSE-CONTENT.md`](https://github.com/QuadriviumPress/modernClassicalMechanics/blob/main/LICENSE-CONTENT.md)).
 Build scripts, PWA assets, and repository tooling are available under the
-[MIT License](LICENSE).
+[MIT License](https://github.com/QuadriviumPress/modernClassicalMechanics/blob/main/LICENSE).
 
 ## Primary text and lineage
 
