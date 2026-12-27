@@ -12,6 +12,5 @@ jobs:
   ci:
     uses: QuadriviumPress/bindery/.github/workflows/ci.yml@main
     with:
-      pre-build-command: python -m ipykernel install --user --name python3 --display-name "Python 3"
       build-command: npm run check
-      run-tests: false
+      pre-build-command: python -m ipykernel install --user --name python3 --display-name "Python 3"

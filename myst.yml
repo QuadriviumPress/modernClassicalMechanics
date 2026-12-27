@@ -215,6 +215,7 @@ site:
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/modernClassicalMechanics/blob/main/SOURCES.md
   options:
+    style: css/custom.css
     favicon: images/favicon.svg
     logo: images/logo.svg
     logo_dark: images/logo-dark.svg

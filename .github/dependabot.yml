@@ -1,4 +1,4 @@
-# Canonical Dependabot config for a Node/Python QuadriviumPress book repo
+# Canonical Dependabot config for a Node-based QuadriviumPress book repo
 version: 2
 updates:
   - package-ecosystem: npm
