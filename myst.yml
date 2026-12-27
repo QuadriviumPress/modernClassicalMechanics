@@ -212,6 +212,8 @@ site:
     - title: GitHub
       url: https://github.com/QuadriviumPress/modernClassicalMechanics
   nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
     - title: Sources & Attribution
       url: https://github.com/QuadriviumPress/modernClassicalMechanics/blob/main/SOURCES.md
   options:

@@ -1,5 +1,7 @@
 {
   "search": {
     "activities": true
-  }
+  },
+  "maxWebBytes": 17000000,
+  "maxExportBytes": 100000000
 }
