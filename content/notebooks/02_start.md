@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 2 - Computing as a tool for science
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 2 notes](02_notes.md) · [Homework sets](#course-homework)
+
++++
+
 
 +++
 

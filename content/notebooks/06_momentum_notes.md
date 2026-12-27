@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 6 - Notes: Linear and Angular Momentum
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 6 activity](06_start.md) · [Homework sets](#course-homework)
+
++++
+
 
 +++
 

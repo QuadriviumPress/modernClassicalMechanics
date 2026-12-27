@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 6 - Notes: Stability and Energy
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 6 activity](06_start.md) · [Homework sets](#course-homework)
+
++++
+
 +++
 
 You have likely already heard of the concept of stability in other classes or contexts. The idea that something is "stable" is a well understood concept in everyday language, but here we mean to put some precision on the statement. 

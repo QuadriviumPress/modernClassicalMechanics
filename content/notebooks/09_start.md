@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 9 - Driven Oscillators and Resonance
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 9 notes](09_notes.md) · [Homework sets](#course-homework)
+
++++
+
 +++
 
 Thus far, we have either worked with energy conserving systems or systems that dissipate energy to the point of stopping their motion. The primary examples have been conservative systems, potential energy oscillators, and systems with damping that extract all the kinetic energy from the system. [Driven Systems](https://en.wikipedia.org/wiki/Driven_oscillator) are systems that are driven by external forcing. We use "forcing" because it's not always a push or a pull. Radio systems use electromagnetic waves to drive the system. Climate systems are driven by thermal forcing. 

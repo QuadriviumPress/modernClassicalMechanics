@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 11 - Notes: The Euler-Lagrange Equation
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 11 activity](11_start.md) · [Homework sets](#course-homework)
+
++++
+
 As we will use it, the [Calculus of Variations](https://en.wikipedia.org/wiki/Calculus_of_variations) focuses on finding the conditions for extrema of quantities that can be expressed as an integral. This might be a very abstract concept, so we will start with a simple example.
 
 This approach might seem a bit alien at first, but it turns out to be an interesting way to develop an equivalent formulation of mechanics. Moreover, the Calculus of Variations is a powerful tool in many fields, and forms the basis for [Lagrangian mechanics](https://en.wikipedia.org/wiki/Lagrangian_mechanics).

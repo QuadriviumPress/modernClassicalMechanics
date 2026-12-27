@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 5 - Conservation Laws
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 5 notes](05_notes.md) · [Homework sets](#course-homework)
+
++++
+
 
 +++
 

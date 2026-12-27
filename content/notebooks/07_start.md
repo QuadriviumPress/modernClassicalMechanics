@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 7 - Nonlinear Dynamics
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 7 notes](07_notes.md) · [Homework sets](#course-homework)
+
++++
+
 We have now built enough tools to tackle some challenging physical systems that have nonlinear equations of motion. The broader field of study that deals with these systems is called [Nonlinear Dynamics](https://en.wikipedia.org/wiki/Nonlinear_system). Nonlinear dynamics or nonlinear science is the study of systems that are described by nonlinear equations. These systems are often chaotic, meaning they are highly sensitive to initial conditions. In many cases, these systems are treated using [dynamical systems theory](https://en.wikipedia.org/wiki/Dynamical_system).
 
 Nonlinear dynamics is the science that has helped us understand the dynamics of [fluids](https://en.wikipedia.org/wiki/Navier%E2%80%93Stokes_equations), [water waves](https://en.wikipedia.org/wiki/Kadomtsev%E2%80%93Petviashvili_equation), [crystals and other optical systems](https://en.wikipedia.org/wiki/Nonlinear_optics), [radio waves](https://en.wikipedia.org/wiki/Li%C3%A9nard_equation), [the weather](https://en.wikipedia.org/wiki/Numerical_weather_prediction), and countless other systems. It has been used in [fluid dynamics](https://en.wikipedia.org/wiki/Turbulence), [plasma physics](https://en.wikipedia.org/wiki/Plasma_modeling), [mechanical systems](https://en.wikipedia.org/wiki/Double_pendulum), and many other fields. [Chaos theory](https://en.wikipedia.org/wiki/Chaos_theory) is associated with nonlinear dynamics and is a subset of the field. Recently, this work has extended to quantum systems, where the Hamiltonian is nonlinear. [Quantum chaos](https://en.wikipedia.org/wiki/Quantum_chaos) is a field that studies the quantum analog of classical chaotic systems.

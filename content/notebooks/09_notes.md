@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 9 - Notes: Driven Oscillations
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 9 activity](09_start.md) · [Homework sets](#course-homework)
+
++++
+
 We have seen that one-dimensional oscillators with only a confining potential-energy term can oscillate forever because energy is conserved. Their waveforms need not be sinusoidal, but bounded one-dimensional motions between turning points are periodic.
 
 Damped oscillators dissipate energy, and so the oscillations will eventually die out. With the damped harmonic oscillator, the oscillations are still periodic, but the amplitude decreases over time. For that model,

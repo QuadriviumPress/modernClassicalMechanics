@@ -2,6 +2,14 @@
 
 Modern Classical Mechanics is an open, computational, project-based course in classical mechanics. Rather than starting from lectures and closed-form solutions, each unit pairs an activity notebook with formal notes so that students build equations of motion, simulate them numerically, and interpret the results themselves.
 
++++ { "tags": ["no-pdf"] }
+
+## Start reading
+
+Begin with [What is Classical Physics?](notebooks/01_start.md), then compare your ideas with the [Unit 1 notes](notebooks/01_notes.md). Use the [homework sets](#course-homework) to apply the methods to new systems.
+
++++
+
 ## What's in the book
 
 The course runs 13 units, moving from foundations to the Lagrangian formulation:
@@ -15,7 +23,7 @@ Each unit's **start** notebook is a hands-on activity — usually simulating a s
 
 ## How to Use This Site
 
-* **Students:** Work through each unit's activity notebook before its notes, run the code yourself, and use the homework sets to practice. Everything is a Jupyter notebook, so you can also download it and run it locally.
+* **Students:** Download the notebooks to run the code locally. Predict how a plot will change before you adjust a parameter.
 * **Educators:** Reuse or remix any unit's notebooks for your own course; the source Markdown cells are the thing to edit, and `myst.yml` controls the table of contents.
 * **Developers:** Help with the MyST build or site tooling — see [How to Contribute](#how-to-contribute) below.
 

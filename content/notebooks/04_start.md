@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 4 - Why does fluid drag complicate things?
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 4 notes](04_notes.md) · [Homework sets](#course-homework)
+
++++
+
 As an object moves through the fluid, the molecules of the fluid collide with the object and exert a force on it. This collision changes the momentum oof the object just a little bit. The collision does so in a random way, but the average effect of all those collisions is to exert a force on the object that is proportional to a function of the object's velocity, $F(v)$. In some cases those collisions occur such that they make an impact; other times they might approach the object more slowly and slide over it in a more frictional interaction. These two behaviors are both fluid drag, but they are different forms.
 
 The first form ($F \sim v^2$) describes the behavior of things like a skydiver falling, a high-speed car, or a baseball thrown through the air. But it can also be valid for the movement of fish in water, or a submarine moving through the ocean.  Through those collisions, the distribution of those forces can cause intra-body forces, which can result in damage or deformation of the object. However, we often model the body as solid and focus on the way this form of air resistance changes the motion. 

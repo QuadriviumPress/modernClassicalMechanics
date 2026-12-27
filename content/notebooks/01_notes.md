@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 1 - Notes: Introduction to Classical Mechanics
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 1 activity](01_start.md) · [Homework sets](#course-homework)
+
++++
+
 ## How do we formulate Classical Mechanics?
 
 In the past, you have learned about [Newton's Laws of Motion](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion). These laws are the foundation of classical mechanics. They are used to describe the motion of objects in the universe. In this course, we will use these laws to describe the motion of particles and rigid bodies. As we progress, we will learn other formulations of classical mechanics, such as the [Lagrangian](https://en.wikipedia.org/wiki/Lagrangian_mechanics) and [Hamiltonian](https://en.wikipedia.org/wiki/Hamiltonian_mechanics) reformulations.

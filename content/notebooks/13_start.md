@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 13 - Lagrangian Mechanics
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 13 notes](13_notes.md) · [Homework sets](#course-homework)
+
++++
+
 The Lagrangian formulation of mechanics allows us to describe the motion of a system in terms of its kinetic and potential energy, rather than its forces. This approach is particularly useful for systems with constraints or when dealing with generalized coordinates. There's a few general concepts that arise in Lagrangian mechanics that make it a powerful tool for analyzing mechanical systems.
 
 First, the Lagrangian formulation emphasizes the idea of independent coordinates while also providing the flexibility to use any set of coordinates that are convenient for the problem at hand. This is in contrast to Newtonian mechanics, which often relies clearly structured position and velocity vectors. 

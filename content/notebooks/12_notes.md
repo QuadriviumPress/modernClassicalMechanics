@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 12 - Notes: Introduction to Lagrangian Mechanics 
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 12 activity](12_start.md) · [Homework sets](#course-homework)
+
++++
+
 
 
 +++

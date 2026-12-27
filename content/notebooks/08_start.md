@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 8 - Oscillations
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 8 notes](08_notes.md) · [Homework sets](#course-homework)
+
++++
+
 +++
 
 Oscillatory or periodic behavior is a common phenomenon in nature. We see it in the motion of pendulums, springs, and other mechanical systems. But oscillations are not limited to mechanical systems; they can also be found in electrical circuits, biological systems, and even in the behavior of populations in ecology. The study of periodic motion is foundational to the understanding of many physical systems because many present themselves with local minima in their potential energy. Alternatively, some systems are confined in ways that lead to periodic motion. 

@@ -22,6 +22,7 @@ Every unit of the course opens with an activity notebook — a hands-on simulati
 
 Each activity has a matching **notes** notebook with the formal derivation — for example, [Unit 10's notes](notebooks/10_notes.md) work through the same damped driven pendulum in more depth.
 
+(course-homework)=
 ## Homework
 
 Eight problem sets apply each unit's tools to new systems: [Homework 1](notebooks/hw1.md), [2](notebooks/hw2.md), [3](notebooks/hw3.md), [4](notebooks/hw4.md), [5](notebooks/hw5.md), [6](notebooks/hw6.md), [7](notebooks/hw7.md), and [8](notebooks/hw8.md).

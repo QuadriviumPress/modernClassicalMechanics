@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 7 - Notes: Critical Points; Phase Space; Trajectories
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 7 activity](07_start.md) · [Homework sets](#course-homework)
+
++++
+
 Thus far, we have developed an approach to solving differential equations for particular trajectories of the different classical systems that we have studied. Typically, we work to develop the equations of motion for a system using Newton's Second Law. Those equations typically have the form
 
 $$\ddot{\vec{x}} = f(\vec{x}, \dot{\vec{x}}, t),$$

@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 8 - Notes: Oscillators and Modeling Oscillations
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 8 activity](08_start.md) · [Homework sets](#course-homework)
+
++++
+
 
 We continue our study of physics phenomena that exhibits recurrent or periodic behavior. Some systems repeat their motion in a regular pattern, and we call them oscillators. 
 

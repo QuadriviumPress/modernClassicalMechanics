@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 6 - Stability and Equilibria
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 6 notes](06_notes.md) · [Homework sets](#course-homework)
+
++++
+
 We have shown that we can develop trajectories of different physical systems by solving the differential equations that describe them. This is a useful approach, but it often means we are focused on a single trajectory. This might be fine if all the trajectories are the same or roughly so, say like the 1D falling ball, or the simple harmonic oscillator. 
 
 Systems can produce multiple families of trajectories depending on the parameter choices, and the initial conditions associated with the problem you are solving. A more general approach that starts us down the road of characterizing the many potential behaviors that a physical system can exhibit is to consider [stability](https://en.wikipedia.org/wiki/Stability_theory). As we will build the toolkit to investigate classical systems, understanding equilibrium points and their stability is a useful step. 

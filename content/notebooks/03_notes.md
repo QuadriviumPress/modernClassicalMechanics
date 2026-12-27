@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 3 - Notes: Making Classical Models
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 3 activity](03_start.md) · [Homework sets](#course-homework)
+
++++
+
 The central enterprise of physics is making and testing models of physical systems. These models we developed are based on the assumptions we make about the physical systems we are studying. As we characterize the system, we make simplifying assumptions that allow us to describe the system in terms of a few key quantities. These quantities are often called the ["degrees of freedom"](https://en.wikipedia.org/wiki/Degrees_of_freedom_(physics_and_chemistry)) of the system.
 
 In Classical Mechanics, we will use formulations of physics, such as [Newton's Laws](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion), to describe the motion of particles. We can also use the [Lagrangian](https://en.wikipedia.org/wiki/Lagrangian_mechanics) and [Hamiltonian](https://en.wikipedia.org/wiki/Hamiltonian_mechanics) formulations of mechanics. These formulations are mathematical expressions of the physical laws that govern the motion of particles.

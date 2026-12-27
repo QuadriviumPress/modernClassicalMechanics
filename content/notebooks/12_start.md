@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 12 - The Principle of Least Action
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 12 notes](12_notes.md) · [Homework sets](#course-homework)
+
++++
+
 +++
 
 [Newtonian Mechanics](https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion) is an incredibly useful model of the natural world. In fact, it wasn't until the mid 1970s that we were able to truly [test Einstein's gravity as a true replacement](https://en.wikipedia.org/wiki/Tests_of_general_relativity) for Newton. That being said, for most terrestrial situations (macroscopic objects moving at low speeds), Newton's mechanics is very good. However, the problem with Newton is that it requires a few things:

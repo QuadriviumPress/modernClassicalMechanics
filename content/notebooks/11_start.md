@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 11 - Calculus of Variations
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 11 notes](11_notes.md) · [Homework sets](#course-homework)
+
++++
+
 +++
 
 We are eventually going to develop some deep principles of classical mechanics that will connect for us the motion of particles and the forces they experience to the energy that moves between aspects of the system. This formulation of mechanics is called [Lagrangian Mechanics](https://en.wikipedia.org/wiki/Lagrangian_mechanics). It is a powerful and elegant way to describe the motion of particles and systems. It is based on the [Calculus of Variations](https://en.wikipedia.org/wiki/Calculus_of_variations), a field of mathematics that is concerned with finding the path that minimizes or maximizes (called "extremization") a certain quantity.

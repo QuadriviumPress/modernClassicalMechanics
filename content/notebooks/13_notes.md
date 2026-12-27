@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 13 - Notes: Examples of Lagrangian Mechanics
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 13 activity](13_start.md) · [Homework sets](#course-homework)
+
++++
+
 
 +++
 

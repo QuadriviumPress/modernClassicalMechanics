@@ -13,6 +13,12 @@ kernelspec:
 
 # Unit 10 - Chaotic Dynamics
 
++++ { "tags": ["no-pdf"] }
+
+[Unit 10 notes](10_notes.md) · [Homework sets](#course-homework)
+
++++
+
 +++
 
 [Chaos theory](https://en.wikipedia.org/wiki/Chaos_theory) is a branch of science that focuses on the study of systems that exhibit chaotic behavior. These systems are quite sensitive to their initial conditions, meaning that small changes or even errors in measurements can lead to vastly different outcomes. These systems tend have strange couplings and feedback loops, making them very difficult to predict. These systems are nonlinear, meaning that the mathematical tools we bring to bear are often more sophisticated. And, computing is often required to simulate and understand the behavior of these systems.
