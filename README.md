@@ -18,7 +18,7 @@ presentation.
 - [`content/index.md`](content/index.md) — book landing page
 - [`content/notebooks/`](content/notebooks/) — unit notes and homework
 - [`content/images/`](content/images/) — figures referenced by the notebooks
-- [`scripts/verify_book.py`](scripts/verify_book.py) — fast structural / accessibility checks
+- `npx myst-tools structure` — fast structural / accessibility checks
 - [`pwa/`](pwa/) — offline page and service worker installed after HTML builds
 - [`.github/workflows/`](.github/workflows/) — CI and GitHub Pages deployment
 
