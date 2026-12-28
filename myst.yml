@@ -1,4 +1,6 @@
 version: 1
+# Shared navigation, theme and link rules. Run npm ci first.
+extends: node_modules/@quadriviumpress/myst-tools/myst.base.yml
 project:
   id: modernClassicalMechanics
   title: Modern Classical Mechanics
@@ -208,16 +210,10 @@ project:
     - file: SOURCES.md
       searchable: false
 site:
-  template: book-theme
   title: Modern Classical Mechanics
   actions:
     - title: GitHub
       url: https://github.com/QuadriviumPress/modernClassicalMechanics
-  nav:
-    - title: Book catalogue
-      url: https://quadriviumpress.github.io/
-    - title: Sources & Attribution
-      url: /sources
   options:
     style: css/custom.css
     favicon: images/favicon.svg

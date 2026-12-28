@@ -20,10 +20,10 @@ npm run build:docx
 
 ## Intentional differences
 
-- `build` and `check` pass `--execute --strict` so Jupyter content runs during the build, and both finish with `node scripts/setup-pwa.mjs`.
+- `build` and `check` pass `--execute --strict` so Jupyter content runs during the build, and both finish with `myst-tools pwa`.
 - Print exports: `build:exports`, `build:pdf`, `build:docx`.
 - Source lives under `content/`, not `chapters/`.
-- `scripts/setup-pwa.mjs` builds icons from `images/logo.svg`, a spinning top drawn for this book.
+- `myst-tools pwa` builds icons from `images/logo.svg`, a spinning top drawn for this book.
 
 ## Presentation gap
 
@@ -31,7 +31,7 @@ Homework is written as notebook sections titled Exercise N, including paper-and-
 
 ## Published site checks
 
-Both `build` and `check` run `scripts/check-site.mjs`. Keep the published
+Both `build` and `check` run `myst-tools check-site`. Keep the published
 page slugs in `scripts/site-check.json` aligned with the TOC when renaming pages.
-For reviewed JPEG photographs, `node scripts/web-photos.mjs images/photo.jpg`
+For reviewed JPEG photographs, `npx myst-tools photos images/photo.jpg`
 writes a sibling AVIF. Preserve the original and its attribution.
