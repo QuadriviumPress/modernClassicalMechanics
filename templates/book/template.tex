@@ -70,6 +70,23 @@
 \let\mcmnewline\newline
 \renewcommand{\newline}{\ifhmode\mcmnewline\else\vspace{0.5\baselineskip}\fi}
 
+%% MyST ends every image with a blank line. Inside a linked video thumbnail
+%% that puts a \par in the text argument of \href, which cannot hold one
+%% ("Paragraph ended before \href@split"). Accept the argument as a long one
+%% and drop the paragraph breaks before handing it to hyperref.
+\NewCommandCopy\mcmhref\href
+\ExplSyntaxOn
+\tl_new:N \l_mcm_href_tl
+\RenewDocumentCommand \href { O{} m +m }
+  {
+    \group_begin:
+    \tl_set:Nn \l_mcm_href_tl {#3}
+    \tl_remove_all:Nn \l_mcm_href_tl { \par }
+    \exp_args:NNnV \group_end: \mcm_href_aux:nn { [ #1 ] {#2} } \l_mcm_href_tl
+  }
+\cs_new_protected:Npn \mcm_href_aux:nn #1#2 { \mcmhref #1 {#2} }
+\ExplSyntaxOff
+
 [- IMPORTS -]
 
 %% ---------------------------------------------------------------------------

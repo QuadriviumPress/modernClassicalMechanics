@@ -149,7 +149,7 @@ As you have noticed, much of what we do in classical mechanics involves solving 
 
 The figure below shows a vector in two dimensions. 
 
-![Vector in Two Dimensions; the vector is defined by its magnitude, $A$, and its direction, $\theta$](../images/notes/unit2/2dvector.png)
+![Vector in two dimensions, defined by its magnitude A and its direction θ](../images/notes/unit2/2dvector.png)
 
 The vector is defined by its magnitude, $A$, and its direction, $\theta$. The vector can be decomposed into two components, $A_x$ and $A_y$, in the $x$ and $y$ directions, respectively.
 
