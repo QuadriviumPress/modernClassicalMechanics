@@ -13,6 +13,7 @@
     "start": "myst start",
     "build": "myst build --html --execute --execute-parallel 4 --strict && myst-tools pwa && myst-tools check-site",
     "verify": "myst-tools verify && myst-tools structure",
+    "deploy": "npm run verify && myst build --html --execute --execute-parallel 4 --strict && myst-tools pwa && myst-tools check-site",
     "check": "npm run verify && myst build --html --execute --execute-parallel 4 --strict --check-links && myst-tools pwa && myst-tools check-site",
     "build:exports": "scripts/build-exports.sh all",
     "build:pdf": "scripts/build-exports.sh pdf",
