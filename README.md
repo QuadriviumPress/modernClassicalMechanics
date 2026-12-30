@@ -19,7 +19,7 @@ presentation.
 - [`content/notebooks/`](content/notebooks/) — unit notes and homework
 - [`content/images/`](content/images/) — figures referenced by the notebooks
 - `npx myst-tools structure` — fast structural / accessibility checks
-- [`pwa/`](pwa/) — offline page and service worker installed after HTML builds
+- `myst-tools site` — installs the shared offline page and service worker after HTML builds
 - [`.github/workflows/`](.github/workflows/) — CI and GitHub Pages deployment
 
 ## Build
