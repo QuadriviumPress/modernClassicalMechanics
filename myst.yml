@@ -18,6 +18,8 @@ project:
     content: CC-BY-NC-4.0
   open_access: true
   github: QuadriviumPress/modernClassicalMechanics
+  thumbnail: images/social-card.png
+  subject: Physics
   keywords:
     - classical mechanics
     - computational physics
@@ -227,3 +229,10 @@ site:
     logo_alt: Spinning top with a precession ring
     logo_text: Modern Classical Mechanics
     hide_authors: true
+  nav:
+    - title: Book catalogue
+      url: https://quadriviumpress.github.io/
+    - title: Sources & Attribution
+      url: /sources
+    - title: Contribute
+      url: https://github.com/QuadriviumPress/modernClassicalMechanics/issues/new?labels=correction

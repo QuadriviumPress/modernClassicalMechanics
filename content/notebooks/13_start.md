@@ -55,6 +55,6 @@ An understanding of physics formulated through [Lagrangian Mechanics](https://en
 
 The video below provides an introduction to this equation and the Standard Model.
 
-[![Standard Model Lagrangian](../images/notes/unit13/standard-model-lagrangian.jpg)](https://youtube.com/watch?v=PHiyQID7SBs)
+[![Standard Model Lagrangian](../images/notes/unit13/standard-model-lagrangian.avif)](https://youtube.com/watch?v=PHiyQID7SBs)
 
 +++

@@ -40,32 +40,32 @@ present.
 
 | Asset | Linked video |
 | --- | --- |
-| `notes/unit1/fluid-mechanics-at-los-alamos.jpg` | https://www.youtube.com/watch?v=myuD81326_o |
-| `notes/unit1/snake-inspired-robotics.jpg` | https://www.youtube.com/watch?v=Qme07fA3Fj4 |
-| `notes/unit2/origins-of-computing.jpg` | https://www.youtube.com/watch?v=-M6lANfzFsM |
-| `notes/unit3/feynman-scientific-modeling.jpg` | https://www.youtube.com/watch?v=dkTncoPqo5Y |
-| `notes/unit3/feynman-process-of-science-lecture.jpg` | https://www.youtube.com/watch?v=EYPapE-3FRw |
-| `notes/unit4/non-newtonian-fluids.jpg` | https://www.youtube.com/watch?v=FrLh1GILomc |
-| `notes/unit4/life-at-low-reynolds-number.jpg` | https://www.youtube.com/watch?v=gZk2bMaqs1E |
-| `notes/unit4/low-reynolds-number-flows.jpg` | https://www.youtube.com/watch?v=8Dst6V4CQME |
-| `notes/unit4/von-karman-vortex-street.jpg` | https://www.youtube.com/watch?v=f3LmjJ1N7YE |
-| `notes/unit4/turbulence-explained.jpg` | https://www.youtube.com/watch?v=RkewD966Y90 |
-| `notes/unit5/feynman-on-units-of-energy.jpg` | https://www.youtube.com/watch?v=roX2NXDUTsM |
-| `notes/unit5/misconception-about-electricity.jpg` | https://www.youtube.com/watch?v=bHIhgxav9LY |
-| `notes/unit5/point-particle-and-real-models.jpg` | https://www.youtube.com/watch?v=fbiNKrqVajM |
-| `notes/unit6/butterfly-effect-and-chaotic-systems.jpg` | https://www.youtube.com/watch?v=fDek6cYijxI |
-| `notes/unit6/chaos-theory-and-randomness.jpg` | https://www.youtube.com/watch?v=5fRhasVmcUE |
-| `notes/unit7/differential-equations-introduction.jpg` | https://www.youtube.com/watch?v=p_di4Zn4wz4 |
-| `notes/unit7/nonlinear-system-phase-portraits.jpg` | https://www.youtube.com/watch?v=vBwyD4JJlSs |
-| `notes/unit8/surprising-secret-of-synchronization.jpg` | https://www.youtube.com/watch?v=t-_VPRCtiUg |
-| `notes/unit9/tacoma-narrows-bridge-collapse.jpg` | https://www.youtube.com/watch?v=mXTSnZgrfxM |
+| `notes/unit1/fluid-mechanics-at-los-alamos.avif` | https://www.youtube.com/watch?v=myuD81326_o |
+| `notes/unit1/snake-inspired-robotics.avif` | https://www.youtube.com/watch?v=Qme07fA3Fj4 |
+| `notes/unit2/origins-of-computing.avif` | https://www.youtube.com/watch?v=-M6lANfzFsM |
+| `notes/unit3/feynman-scientific-modeling.avif` | https://www.youtube.com/watch?v=dkTncoPqo5Y |
+| `notes/unit3/feynman-process-of-science-lecture.avif` | https://www.youtube.com/watch?v=EYPapE-3FRw |
+| `notes/unit4/non-newtonian-fluids.avif` | https://www.youtube.com/watch?v=FrLh1GILomc |
+| `notes/unit4/life-at-low-reynolds-number.avif` | https://www.youtube.com/watch?v=gZk2bMaqs1E |
+| `notes/unit4/low-reynolds-number-flows.avif` | https://www.youtube.com/watch?v=8Dst6V4CQME |
+| `notes/unit4/von-karman-vortex-street.avif` | https://www.youtube.com/watch?v=f3LmjJ1N7YE |
+| `notes/unit4/turbulence-explained.avif` | https://www.youtube.com/watch?v=RkewD966Y90 |
+| `notes/unit5/feynman-on-units-of-energy.avif` | https://www.youtube.com/watch?v=roX2NXDUTsM |
+| `notes/unit5/misconception-about-electricity.avif` | https://www.youtube.com/watch?v=bHIhgxav9LY |
+| `notes/unit5/point-particle-and-real-models.avif` | https://www.youtube.com/watch?v=fbiNKrqVajM |
+| `notes/unit6/butterfly-effect-and-chaotic-systems.avif` | https://www.youtube.com/watch?v=fDek6cYijxI |
+| `notes/unit6/chaos-theory-and-randomness.avif` | https://www.youtube.com/watch?v=5fRhasVmcUE |
+| `notes/unit7/differential-equations-introduction.avif` | https://www.youtube.com/watch?v=p_di4Zn4wz4 |
+| `notes/unit7/nonlinear-system-phase-portraits.avif` | https://www.youtube.com/watch?v=vBwyD4JJlSs |
+| `notes/unit8/surprising-secret-of-synchronization.avif` | https://www.youtube.com/watch?v=t-_VPRCtiUg |
+| `notes/unit9/tacoma-narrows-bridge-collapse.avif` | https://www.youtube.com/watch?v=mXTSnZgrfxM |
 | `notes/unit10/A_Trajectory_Through_Phase_Space_in_a_Lorenz_Attractor.gif` | Currently commented out in Unit 10 start; keep or remove before treating as active figure |
-| `notes/unit11/brachistochrone-problem-video.jpg` | https://www.youtube.com/watch?v=Cld0p3a43fU |
-| `notes/unit11/minimal-surfaces-and-calculus-of-variations.jpg` | https://www.youtube.com/watch?v=8SABptOYUVk |
-| `notes/unit12/principle-of-least-action.jpg` | https://www.youtube.com/watch?v=Q_CQDSlmboA |
-| `notes/unit12/introduction-to-lagrangian-dynamics.jpg` | https://www.youtube.com/watch?v=KpLno70oYHE |
-| `notes/unit13/standard-model-lagrangian.jpg` | https://www.youtube.com/watch?v=PHiyQID7SBs |
-| `activities/usain-bolt-2008-olympics-100-meter.jpg` | https://www.youtube.com/watch?v=93dC0o2aHto |
+| `notes/unit11/brachistochrone-problem-video.avif` | https://www.youtube.com/watch?v=Cld0p3a43fU |
+| `notes/unit11/minimal-surfaces-and-calculus-of-variations.avif` | https://www.youtube.com/watch?v=8SABptOYUVk |
+| `notes/unit12/principle-of-least-action.avif` | https://www.youtube.com/watch?v=Q_CQDSlmboA |
+| `notes/unit12/introduction-to-lagrangian-dynamics.avif` | https://www.youtube.com/watch?v=KpLno70oYHE |
+| `notes/unit13/standard-model-lagrangian.avif` | https://www.youtube.com/watch?v=PHiyQID7SBs |
+| `activities/usain-bolt-2008-olympics-100-meter.avif` | https://www.youtube.com/watch?v=93dC0o2aHto |
 
 ## Policy for new material
 

@@ -390,7 +390,7 @@ plt.show()
 
 The [Brachistochrone problem](https://en.wikipedia.org/wiki/Brachistochrone_problem) is a classic problem in the Calculus of Variations. It asks the question: "What is the shape of the curve that a bead will follow under the influence of gravity to reach the bottom in the shortest time?"  Here's a great video from [Steven Strogatz](https://en.wikipedia.org/wiki/Steven_Strogatz) that explains the problem and its solution.
 
-[![Youtube Video on the Brachistochrone Problem](../images/notes/unit11/brachistochrone-problem-video.jpg)](https://www.youtube.com/watch?v=Cld0p3a43fU)
+[![Youtube Video on the Brachistochrone Problem](../images/notes/unit11/brachistochrone-problem-video.avif)](https://www.youtube.com/watch?v=Cld0p3a43fU)
 
 Source: <https://www.youtube.com/watch?v=Cld0p3a43fU>
 

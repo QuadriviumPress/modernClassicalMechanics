@@ -76,7 +76,7 @@ While it might appear there's little room for using Classical Mechanics in resea
 [Researchers at Los Alamos National Lab](https://www.lanl.gov/org/ddste/aldsc/theoretical/fluid-dynamics-solid-mechanics/index.php) do a variety of research using fluid mechanics models.
 
 
-[![Thumbnail for a video about fluid mechanics at Los Alamos](../images/notes/unit1/fluid-mechanics-at-los-alamos.jpg)](https://youtube.com/watch?v=myuD81326_o)
+[![Thumbnail for a video about fluid mechanics at Los Alamos](../images/notes/unit1/fluid-mechanics-at-los-alamos.avif)](https://youtube.com/watch?v=myuD81326_o)
 
 Source: <https://www.youtube.com/watch?v=myuD81326_o>
 
@@ -86,7 +86,7 @@ Source: <https://www.youtube.com/watch?v=myuD81326_o>
 
 A [research lab at Georgia Tech](https://crablab.gatech.edu/) uses Classical Mechanics to model the motion of animals and then uses that information to build robots that can move like animals.
 
-[![Thumbnail for a video about snake-inspired robotics](../images/notes/unit1/snake-inspired-robotics.jpg)](https://youtube.com/watch?v=Qme07fA3Fj4)
+[![Thumbnail for a video about snake-inspired robotics](../images/notes/unit1/snake-inspired-robotics.avif)](https://youtube.com/watch?v=Qme07fA3Fj4)
 
 Source: <https://www.youtube.com/watch?v=Qme07fA3Fj4>
 

@@ -96,7 +96,7 @@ The three vectors $\boldsymbol{a}$, $\boldsymbol{b}$, and $\boldsymbol{c}$ are t
 Our first numerical attempt will involve reading data from file or just setting up two vectors, one for position and one for time. Our data are from  
 
 [![Usain Bolt's world record 100m during the olympic games in Beijing in
-2008](../images/activities/usain-bolt-2008-olympics-100-meter.jpg)](https://youtube.com/watch?v=93dC0o2aHto)
+2008](../images/activities/usain-bolt-2008-olympics-100-meter.avif)](https://youtube.com/watch?v=93dC0o2aHto)
 
 - Direct Link: [https://youtube.com/watch?v=93dC0o2aHto](https://youtube.com/watch?v=93dC0o2aHto)
 

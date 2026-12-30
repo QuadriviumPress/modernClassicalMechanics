@@ -31,7 +31,7 @@ Differential equations are the language of classical mechanics. They describe ho
 
 ### Differential equations, a tourist's guide (27 min)
 
-[![Differential Equations](../images/notes/unit7/differential-equations-introduction.jpg)](https://www.youtube.com/watch?v=p_di4Zn4wz4)
+[![Differential Equations](../images/notes/unit7/differential-equations-introduction.avif)](https://www.youtube.com/watch?v=p_di4Zn4wz4)
 
 Source: <https://www.youtube.com/watch?v=p_di4Zn4wz4>
 
@@ -47,7 +47,7 @@ We will go into the details of how to construct and develop phase portraits in c
 
 ### Drawing Phase Portraits for Nonlinear Systems (26 min)
 
-[![Drawing Phase Portraits for Nonlinear Systems](../images/notes/unit7/nonlinear-system-phase-portraits.jpg)](https://www.youtube.com/watch?v=vBwyD4JJlSs)
+[![Drawing Phase Portraits for Nonlinear Systems](../images/notes/unit7/nonlinear-system-phase-portraits.avif)](https://www.youtube.com/watch?v=vBwyD4JJlSs)
 
 Source: <https://www.youtube.com/watch?v=vBwyD4JJlSs>
 

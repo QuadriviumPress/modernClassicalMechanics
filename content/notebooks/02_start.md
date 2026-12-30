@@ -69,7 +69,7 @@ The history of scientific computing is deeply intertwined with the evolution of 
 
 To get an introductory overview, the video below from Futurology is a helpful resource, but it is by no means comprehensive or critical.
 
-[![Thumbnail for a video about the origins of computing](../images/notes/unit2/origins-of-computing.jpg)](https://youtube.com/watch?v=-M6lANfzFsM)
+[![Thumbnail for a video about the origins of computing](../images/notes/unit2/origins-of-computing.avif)](https://youtube.com/watch?v=-M6lANfzFsM)
 
 Source: <https://www.youtube.com/watch?v=-M6lANfzFsM>
 
