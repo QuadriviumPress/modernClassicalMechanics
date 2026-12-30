@@ -138,6 +138,10 @@ project:
           level: 0
         - file: content/notebooks/hw8.md
           level: 0
+  abbreviations:
+    SHO: simple harmonic oscillator
+    ODE: ordinary differential equation
+    FBD: free-body diagram
   toc:
     - file: content/index.md
     - title: Course information
@@ -215,6 +219,7 @@ site:
     - title: GitHub
       url: https://github.com/QuadriviumPress/modernClassicalMechanics
   options:
+    outline_maxdepth: 2
     style: css/custom.css
     favicon: images/favicon.svg
     logo: images/logo.svg
