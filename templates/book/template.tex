@@ -3,7 +3,7 @@
 %% A local jtex template, referenced from myst.yml as `template: ./templates/book`.
 %% It began as MyST's stock `plain_latex_book` and diverges from it in three ways:
 %%
-%%   1. Sectioning depth pinned to match the website's numbering (units and
+%%   1. Sectioning depth pinned to match the website's numbering (chapters and
 %%      their `##` sections; deeper headings are left unnumbered).
 %%   2. Page geometry and running heads for something meant to be printed.
 %%   3. A copyright page in \frontmatter, since index.md is the website's
@@ -40,6 +40,14 @@
 %% myst.yml routes them here rather than a bare `verbatim`, which never wraps
 %% and runs long lines (assignments, wide plt calls) off the page edge.
 \usepackage{listings}
+\usepackage{needspace}
+
+%% Shared myst-media print transform for exercises and solutions.
+\newcommand{\mystexercisestart}{\par\needspace{3\baselineskip}\medskip\noindent}
+\newcommand{\mystexerciseend}{\par\medskip}
+\newcommand{\mystsolutionstart}{\par\needspace{3\baselineskip}\smallskip
+  \begingroup\leftskip=1.2em\relax\noindent}
+\newcommand{\mystsolutionend}{\par\endgroup\medskip}
 %% A code cell with no language on the fence (a plain code block, not a
 %% ```python cell) reaches here as `[language=undefined]` -- myst-to-tex
 %% interpolates a missing `node.lang` verbatim rather than omitting the key.
@@ -92,7 +100,7 @@
 %% ---------------------------------------------------------------------------
 %% Numbering
 %%
-%% The website numbers units and `##` sections within a notebook and leaves
+%% The website numbers chapters and `##` sections within a notebook and leaves
 %% everything deeper unnumbered; these counters are the LaTeX spelling of
 %% that, so a printed "Section 4.2" means the same thing as on the site.
 %% ---------------------------------------------------------------------------
@@ -157,7 +165,10 @@ attribution, under the same licence:\par\smallskip
 
 \tableofcontents
 
-\mainmatter
+%% The first article is the preface. The problem sets begin at the first part.
+\setcounter{secnumdepth}{-1}
+\AddToHookNext{include/after}{\mainmatter\setcounter{secnumdepth}{1}}
+\AddToHookNext{cmd/part/before}{\backmatter\setcounter{secnumdepth}{-1}}
 [- CONTENT -]
 
 [# if doc.bibliography #]

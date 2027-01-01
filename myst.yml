@@ -26,6 +26,47 @@ project:
     - nonlinear dynamics
     - Lagrangian mechanics
     - open textbook
+  # Bindery media configuration
+  plugins:
+    - node_modules/@quadriviumpress/myst-media/export.mjs
+  static_files:
+    - redirects/start
+    - redirects/notes
+    - redirects/start-1
+    - redirects/notes-1
+    - redirects/start-2
+    - redirects/notes-2
+    - redirects/start-3
+    - redirects/notes-3
+    - redirects/start-4
+    - redirects/notes-4
+    - redirects/momentum-notes
+    - redirects/start-5
+    - redirects/notes-5
+    - redirects/start-6
+    - redirects/notes-6
+    - redirects/start-7
+    - redirects/notes-7
+    - redirects/start-8
+    - redirects/notes-8
+    - redirects/start-9
+    - redirects/notes-9
+    - redirects/start-10
+    - redirects/notes-10
+    - redirects/start-11
+    - redirects/notes-11
+    - redirects/start-12
+    - redirects/notes-12
+    - redirects/hw1
+    - redirects/hw2
+    - redirects/hw3
+    - redirects/hw4
+    - redirects/hw5
+    - redirects/hw6
+    - redirects/hw7
+    - redirects/hw8
+    - redirects/activities
+  # End Bindery media configuration
   settings:
     output_matplotlib_strings: remove
     myst_to_tex:
@@ -60,159 +101,88 @@ project:
       template: ./templates/book
       output: exports/modernClassicalMechanics.pdf
       articles:
-        - file: content/index.md
+        - file: front/preface.md
           level: 0
-        - title: Course Information
+        - file: chapters/ch-01-classical-mechanics.md
+          level: 0
+        - file: chapters/ch-02-computing-and-mathematics.md
+          level: 0
+        - file: chapters/ch-03-mathematical-modeling.md
+          level: 0
+        - file: chapters/ch-04-equations-of-motion.md
+          level: 0
+        - file: chapters/ch-05-work-and-energy.md
+          level: 0
+        - file: chapters/ch-06-momentum.md
+          level: 0
+        - file: chapters/ch-07-equilibrium-and-stability.md
+          level: 0
+        - file: chapters/ch-08-nonlinear-dynamics.md
+          level: 0
+        - file: chapters/ch-09-oscillations.md
+          level: 0
+        - file: chapters/ch-10-driven-oscillations.md
+          level: 0
+        - file: chapters/ch-11-chaos.md
+          level: 0
+        - file: chapters/ch-12-calculus-of-variations.md
+          level: 0
+        - file: chapters/ch-13-stationary-action.md
+          level: 0
+        - file: chapters/ch-14-lagrangian-mechanics.md
+          level: 0
+        - title: Problem sets
           level: -1
-        - file: content/activities.md
+        - file: problems/set-01.md
           level: 0
-        - file: content/resources.md
+        - file: problems/set-02.md
           level: 0
-        - file: content/notebooks/01_start.md
+        - file: problems/set-03.md
           level: 0
-        - file: content/notebooks/01_notes.md
+        - file: problems/set-04.md
           level: 0
-        - file: content/notebooks/02_start.md
+        - file: problems/set-05.md
           level: 0
-        - file: content/notebooks/02_notes.md
+        - file: problems/set-06.md
           level: 0
-        - file: content/notebooks/03_start.md
+        - file: problems/set-07.md
           level: 0
-        - file: content/notebooks/03_notes.md
+        - file: problems/set-08.md
           level: 0
-        - file: content/notebooks/04_start.md
-          level: 0
-        - file: content/notebooks/04_notes.md
-          level: 0
-        - file: content/notebooks/05_start.md
-          level: 0
-        - file: content/notebooks/05_notes.md
-          level: 0
-        - file: content/notebooks/06_start.md
-          level: 0
-        - file: content/notebooks/06_notes.md
-          level: 0
-        - file: content/notebooks/06_momentum_notes.md
-          level: 0
-        - file: content/notebooks/07_start.md
-          level: 0
-        - file: content/notebooks/07_notes.md
-          level: 0
-        - file: content/notebooks/08_start.md
-          level: 0
-        - file: content/notebooks/08_notes.md
-          level: 0
-        - file: content/notebooks/09_start.md
-          level: 0
-        - file: content/notebooks/09_notes.md
-          level: 0
-        - file: content/notebooks/10_start.md
-          level: 0
-        - file: content/notebooks/10_notes.md
-          level: 0
-        - file: content/notebooks/11_start.md
-          level: 0
-        - file: content/notebooks/11_notes.md
-          level: 0
-        - file: content/notebooks/12_start.md
-          level: 0
-        - file: content/notebooks/12_notes.md
-          level: 0
-        - file: content/notebooks/13_start.md
-          level: 0
-        - file: content/notebooks/13_notes.md
-          level: 0
-        - title: Homework
-          level: -1
-        - file: content/notebooks/hw1.md
-          level: 0
-        - file: content/notebooks/hw2.md
-          level: 0
-        - file: content/notebooks/hw3.md
-          level: 0
-        - file: content/notebooks/hw4.md
-          level: 0
-        - file: content/notebooks/hw5.md
-          level: 0
-        - file: content/notebooks/hw6.md
-          level: 0
-        - file: content/notebooks/hw7.md
-          level: 0
-        - file: content/notebooks/hw8.md
+        - file: back/resources.md
           level: 0
   abbreviations:
     SHO: simple harmonic oscillator
     ODE: ordinary differential equation
     FBD: free-body diagram
   toc:
-    - file: content/index.md
-    - title: Course information
+    - file: index.md
+    - file: front/preface.md
+    - file: chapters/ch-01-classical-mechanics.md
+    - file: chapters/ch-02-computing-and-mathematics.md
+    - file: chapters/ch-03-mathematical-modeling.md
+    - file: chapters/ch-04-equations-of-motion.md
+    - file: chapters/ch-05-work-and-energy.md
+    - file: chapters/ch-06-momentum.md
+    - file: chapters/ch-07-equilibrium-and-stability.md
+    - file: chapters/ch-08-nonlinear-dynamics.md
+    - file: chapters/ch-09-oscillations.md
+    - file: chapters/ch-10-driven-oscillations.md
+    - file: chapters/ch-11-chaos.md
+    - file: chapters/ch-12-calculus-of-variations.md
+    - file: chapters/ch-13-stationary-action.md
+    - file: chapters/ch-14-lagrangian-mechanics.md
+    - title: Problem sets
       children:
-        - file: content/activities.md
-        - file: content/resources.md
-    - title: Unit 1 — Introduction
-      children:
-        - file: content/notebooks/01_start.md
-        - file: content/notebooks/01_notes.md
-    - title: Unit 2 — Computing and mathematical preliminaries
-      children:
-        - file: content/notebooks/02_start.md
-        - file: content/notebooks/02_notes.md
-    - title: Unit 3 — Mathematical modeling
-      children:
-        - file: content/notebooks/03_start.md
-        - file: content/notebooks/03_notes.md
-    - title: Unit 4 — Equations of motion
-      children:
-        - file: content/notebooks/04_start.md
-        - file: content/notebooks/04_notes.md
-    - title: Unit 5 — Conservation laws
-      children:
-        - file: content/notebooks/05_start.md
-        - file: content/notebooks/05_notes.md
-    - title: Unit 6 — Stability, energy, and momentum
-      children:
-        - file: content/notebooks/06_start.md
-        - file: content/notebooks/06_notes.md
-        - file: content/notebooks/06_momentum_notes.md
-    - title: Unit 7 — Nonlinear dynamics
-      children:
-        - file: content/notebooks/07_start.md
-        - file: content/notebooks/07_notes.md
-    - title: Unit 8 — Oscillations
-      children:
-        - file: content/notebooks/08_start.md
-        - file: content/notebooks/08_notes.md
-    - title: Unit 9 — Driven oscillations and resonance
-      children:
-        - file: content/notebooks/09_start.md
-        - file: content/notebooks/09_notes.md
-    - title: Unit 10 — Chaotic dynamics
-      children:
-        - file: content/notebooks/10_start.md
-        - file: content/notebooks/10_notes.md
-    - title: Unit 11 — Calculus of variations
-      children:
-        - file: content/notebooks/11_start.md
-        - file: content/notebooks/11_notes.md
-    - title: Unit 12 — The principle of least action
-      children:
-        - file: content/notebooks/12_start.md
-        - file: content/notebooks/12_notes.md
-    - title: Unit 13 — Lagrangian mechanics
-      children:
-        - file: content/notebooks/13_start.md
-        - file: content/notebooks/13_notes.md
-    - title: Homework
-      children:
-        - file: content/notebooks/hw1.md
-        - file: content/notebooks/hw2.md
-        - file: content/notebooks/hw3.md
-        - file: content/notebooks/hw4.md
-        - file: content/notebooks/hw5.md
-        - file: content/notebooks/hw6.md
-        - file: content/notebooks/hw7.md
-        - file: content/notebooks/hw8.md
+        - file: problems/set-01.md
+        - file: problems/set-02.md
+        - file: problems/set-03.md
+        - file: problems/set-04.md
+        - file: problems/set-05.md
+        - file: problems/set-06.md
+        - file: problems/set-07.md
+        - file: problems/set-08.md
+    - file: back/resources.md
     - file: SOURCES.md
       searchable: false
 site:

@@ -1,50 +1,62 @@
 # Modern Classical Mechanics
 
-An open collection of notes, activities, and computational resources for
-learning and teaching classical mechanics.
+An open textbook with 14 chapters, executable Python investigations, and
+eight problem sets. Start with the [reading guide](front/preface.md).
 
 ## Acknowledgment
 
 This project acknowledges the earlier work of Danny Caballero and other contributors. The present edition has been substantially revised and should not be interpreted as authored or endorsed by them.
 
-The book is built with [MyST Markdown](https://mystmd.org/) from Jupyter
-notebooks and Markdown pages. The notebooks remain the source of truth; MyST
-provides the website, navigation, search, math rendering, and notebook-aware
-presentation.
+The book is built with [MyST Markdown](https://mystmd.org/) from Jupytext
+Markdown notebooks and course pages. The Markdown files are the editable
+sources. See [Resources](back/resources.md#running-notebooks) for instructions
+on opening a notebook in JupyterLab.
 
 ## Structure
 
 - [`myst.yml`](myst.yml) — project metadata and table of contents
-- [`content/index.md`](content/index.md) — book landing page
-- [`content/notebooks/`](content/notebooks/) — unit notes and homework
-- [`content/images/`](content/images/) — figures referenced by the notebooks
+- [`index.md`](index.md) — book landing page
+- [`front/preface.md`](front/preface.md) — reading guide and problem set sequence
+- [`chapters/`](chapters/) — one executable Markdown notebook per chapter
+- [`problems/`](problems/) — independent graded problem sets
+- [`back/resources.md`](back/resources.md) — references and notebook setup
+- [`images/`](images/) — figures referenced by the notebooks
 - `npx myst-tools structure` — fast structural / accessibility checks
 - `myst-tools site` — installs the shared offline page and service worker after HTML builds
 - [`.github/workflows/`](.github/workflows/) — CI and GitHub Pages deployment
 
 ## Build
 
-Use Node 26 (`nvm use` if you have nvm; see `.nvmrc`).
+Use Node 26, npm 11, and Python 3.12. Keep the Python environment active
+while building so MyST can launch Jupyter and run the code cells.
 
 ```bash
-npm install
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+npm ci
 npm run start          # live preview
 npm run build          # execute notebooks, strict HTML build, then PWA assets
 npm run verify         # fast structural checks (TOC, labels, images, alt text)
 npm run check          # verify + executed strict build + link check + PWA
 ```
 
-For reproducible installs after `package-lock.json` exists, use `npm ci`.
+Use `npm install` when updating the lockfile after a dependency change.
 Generated output is written to `_build/` and is not committed. Pull requests
 are checked by CI, and pushes to `main` deploy `_build/html` to GitHub Pages.
 The HTML build also installs progressive-web-app assets under `_build/html/`
 so the published site can be installed and read offline.
 
+During installation, npm generates redirects for former activity, notes, and
+homework URLs from [the route map](scripts/legacy-links.json). When adding
+a route, include its directory in the book’s Bindery profile under
+`localStatic` and in `project.static_files` in `myst.yml`.
+
 ## Print editions
 
 The whole book can also be built as a PDF and a Word document, using the
 LaTeX template in [`templates/book/`](templates/book/). Requires a TeX Live
-install with XeLaTeX and latexmk for the PDF, and additionally
+install with XeLaTeX, latexmk, and Poppler’s `pdftotext` for the PDF, and additionally
 [pandoc](https://pandoc.org/) for the DOCX (the DOCX is built from the PDF's
 intermediate `.tex` rather than MyST's own `--docx` writer, which drops
 equations in as raw LaTeX strings rather than editable Word math — see
@@ -63,10 +75,14 @@ stays populated without every push paying for a TeX Live install.
 
 ## Editing
 
+Use `npm run verify` to check notebook metadata, the preface, practice
+solutions, and grading totals. The export commands also compare the printed
+point values and solution counts with the Markdown sources. Use the npm
+commands for print builds so the shared exercise transform runs.
+
 Edit the Markdown cells in the source notebooks directly. Images referenced
-from a notebook in `content/notebooks/` use paths such as
-`../images/notes/unit1/figure.png`. Update the `project.toc` in `myst.yml` when
-adding or removing pages.
+from a notebook in `chapters/` use paths such as
+`../images/notes/unit1/box_fbd.png`. Keep the preface, `project.toc`, and the print article list in `myst.yml` in sync.
 
 See the [MyST guide](https://mystmd.org/guide) for supported Markdown,
 directives, math, figures, citations, and cross-references.

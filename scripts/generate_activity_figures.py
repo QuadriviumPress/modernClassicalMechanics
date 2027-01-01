@@ -12,7 +12,7 @@ from matplotlib.patches import Arc, Circle, FancyArrowPatch, PathPatch, Rectangl
 from matplotlib.path import Path as MplPath
 
 
-OUT = Path(__file__).resolve().parents[1] / "content/images/activities"
+OUT = Path(__file__).resolve().parents[1] / "images/activities"
 
 
 def save(fig, name):

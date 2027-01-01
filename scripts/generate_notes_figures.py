@@ -16,7 +16,7 @@ from matplotlib.patches import Arc, Circle, Polygon, Rectangle, Wedge
 
 
 ROOT = Path(__file__).resolve().parents[1]
-OUT = ROOT / "content" / "images" / "notes"
+OUT = ROOT / "images" / "notes"
 
 BLUE = "#377eb8"
 RED = "#d73027"

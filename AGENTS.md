@@ -14,6 +14,9 @@ the original and its attribution.
 
 ## Commands
 
+Activate a Python 3.12 environment with `requirements.txt` installed.
+Use `npm run check:project` for the course checks alone.
+
 ```bash
 npm run start
 npm run build
@@ -28,11 +31,21 @@ npm run build:docx
 
 ## Intentional differences
 
-- `build` and `check` pass `--execute --strict` so Jupyter content runs during the build, and both finish with `myst-tools pwa`.
+- `build` and `check` pass `--execute --strict` so Jupyter content runs during the build, and the shared site command installs the PWA and checks the output.
 - Print exports: `build:exports`, `build:pdf`, `build:docx`.
-- Source lives under `content/`, not `chapters/`.
+- Each `chapters/ch-NN-slug.md` combines an investigation and theory in one Python kernel. Keep graded notebooks under `problems/`.
 - `myst-tools pwa` builds icons from `images/logo.svg`, a spinning top drawn for this book.
+
+## Notebook presentation
+
+- Keep Jupytext Markdown as the source. Preserve executable cell order and keep each directive inside a single Markdown cell.
+- Each chapter opens with learning objectives and a reading prompt. Close with a summary, a labeled practice exercise and a linked dropdown solution.
+- Homework uses topic headings and labeled exercises with explicit local numbers and point values. Keep graded answers out of the book.
+- Add new notebooks to the preface, TOC and print articles. Run `npm run verify` and `npm run check`.
+- Build print editions through the npm scripts. They enable the shared print transform and verify the exercises and solutions in the resulting files.
 
 ## Presentation gap
 
-Homework is written as notebook sections titled Exercise N, including paper-and-pencil and Jupyter submissions. It does not use `{exercise}` or `{solution}`. Aligning that computational pedagogy is deferred.
+A computational exercise can continue across several notebook cells. Wrap the
+opening prompt in the exercise directive and keep later code and response cells
+separate so students can run them in Jupyter.

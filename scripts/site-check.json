@@ -1,6 +1,8 @@
 {
   "search": {
-    "activities": true,
+    "preface": true,
+    "ch-01-classical-mechanics": true,
+    "set-08": true,
     "sources": false
   },
   "maxWebBytes": 17000000,

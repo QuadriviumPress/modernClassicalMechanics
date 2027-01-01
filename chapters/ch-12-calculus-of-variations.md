@@ -1,0 +1,572 @@
+---
+jupytext:
+  text_representation:
+    extension: .md
+    format_name: myst
+    format_version: 0.13
+    jupytext_version: 1.19.5
+kernelspec:
+  display_name: Python 3
+  language: python
+  name: python3
+short_title: "12. Calculus of Variations"
+label: ch-12
+numbering:
+  enumerator: "12.%s"
+  heading_1: true
+---
+
+# Calculus of Variations
+
++++ { "tags": ["no-pdf"] }
+
+[Chapter summary](#summary-12) · [Problem set 8](../problems/set-08.md)
+
++++
+
+```{note} Learning objectives
+Express a path problem as a functional and apply the Euler–Lagrange equation with fixed endpoints.
+```
+
+```{tip} As you read
+:class: qp-chapter
+
+Choose a trial path with fixed endpoints. Which boundary term vanishes when you integrate by parts?
+```
+
++++
+
+## Which route gets you there first?
+
+Stand on a beach 30 m from a straight shoreline. A buoy lies 20 m offshore and 60 m along the beach from the nearest point on the shore. You can run at 6 m/s and swim at 2 m/s. Where should you enter the water?
+
+Let the shore be the $x$ axis. Your starting point is $(0,-30)$, the buoy is at $(60,20)$, and you enter the water at $(x,0)$. Assume constant speeds and a straight path in each medium. Draw the direct line to the buoy. It crosses the shore at $x=36$ m. Would you enter earlier or later?
+
+The travel time is the sum of two lengths divided by their respective speeds.
+
+$$T(x)=\frac{\sqrt{x^2+30^2}}{6}+\frac{\sqrt{(60-x)^2+20^2}}{2}.$$
+
+```{code-cell} ipython3
+import numpy as np
+import matplotlib.pyplot as plt
+
+def travel_time(x, swim_speed):
+    return np.hypot(x, 30)/6 + np.hypot(60-x, 20)/swim_speed
+
+x = np.linspace(0, 60, 601)
+fig, ax = plt.subplots(figsize=(6, 3.5))
+for speed in [2, 6]:
+    time = travel_time(x, speed)
+    best = np.argmin(time)
+    ax.plot(x, time, label=f"Swim at {speed} m/s")
+    ax.scatter(x[best], time[best], color="black")
+    print(f"Enter at {x[best]:.1f} m, travel time {time[best]:.2f} s")
+ax.set(xlabel="Entry point along shore (m)", ylabel="Travel time (s)")
+ax.legend()
+plt.tight_layout()
+plt.show()
+```
+
+**Check the result.** When both speeds are equal, the fastest route is the shortest one. The minimum should return to 36 m. For the slower swimmer, compare the minimum time with the time for the direct route. How many seconds do you save?
+
+## From one adjustable point to a whole path
+
+Move the entry point a little to the right. You add running time and save swimming time. At an interior minimum these changes cancel to first order. Differentiating $T$ gives
+
+$$\frac{x}{6\sqrt{x^2+30^2}}=\frac{60-x}{2\sqrt{(60-x)^2+20^2}}.$$
+
+The numerators divided by the corresponding path lengths are the sines of the angles measured from the shoreline normal. This is the geometry of Snell's law.
+
+Now imagine that the speed changes continuously with water depth. Divide the water into thin strips and allow a bend at every boundary. As the strips narrow, the adjustable object becomes a curve. A **functional** assigns a number, here a travel time, to each curve. The calculus of variations asks how that number changes when we perturb the curve while respecting the endpoints.
+
+## The Brachistochrone Problem (16 minute video)
+
+Let a bead slide from rest along a frictionless wire to a lower point. A steep initial descent gives the bead more speed early in the trip. A shallow descent may give a shorter route. Sketch two tracks with the same endpoints and predict which bead arrives first. The fastest track is an arc of a cycloid.
+
+[![Youtube Video on the Brachistochrone Problem](../images/notes/unit11/brachistochrone-problem-video.avif)](https://www.youtube.com/watch?v=Cld0p3a43fU)
+
+Source: <https://www.youtube.com/watch?v=Cld0p3a43fU>
+
+## The Math of Bubbles (17 minute video)
+
+In the video below, we learn about the [Soap Bubble Problem](https://en.wikipedia.org/wiki/Soap_bubble), which is another classic problem in the calculus of variations. The goal is to find the shape of a soap bubble that minimizes surface area for a given volume.
+
+[![The Math of Bubbles: Minimal Surfaces & the Calculus of Variations](../images/notes/unit11/minimal-surfaces-and-calculus-of-variations.avif)](https://youtube.com/watch?v=8SABptOYUVk)
+
+Source: <https://youtube.com/watch?v=8SABptOYUVk>
+
++++
+
+As we will use it, the [Calculus of Variations](https://en.wikipedia.org/wiki/Calculus_of_variations) focuses on finding the conditions for extrema of quantities that can be expressed as an integral. This might be a very abstract concept, so we will start with a simple example.
+
+This approach might seem a bit alien at first, but it turns out to be an interesting way to develop an equivalent formulation of mechanics. Moreover, the Calculus of Variations is a powerful tool in many fields, and forms the basis for [Lagrangian mechanics](https://en.wikipedia.org/wiki/Lagrangian_mechanics).
+
+To do this, we will derive (in 1D) the [Euler-Lagrange equation](https://en.wikipedia.org/wiki/Euler%E2%80%93Lagrange_equation). This equation gives us a way to find the function that makes the integral of a given functional stationary (its first variation vanishes).
+
++++
+
+## Canonical Conceptualization - Finding the Shortest Path in a Plane
+
+Using the Calculus of Variations, we can show that the shortest path between two points in a plane is a straight line. This is a classic example, but it illustrates the concept well. Consider a general path in two-dimensional space that connects two points, say $s_1 = \langle x_1, y_1 \rangle$ and $s_2 = \langle x_2, y_2 \rangle$. We can represent this path as a function $y(x)$. The figure below illustrates the setup.
+
+```{code-cell} ipython3
+:tags: [hide-input]
+
+import numpy as np
+import matplotlib.pyplot as plt
+plt.style.use('seaborn-v0_8-colorblind')
+
+x1, x2 = 1, 5 
+xvals = np.linspace(x1, x2, 100)
+
+ygeneric = np.sin((xvals - x1) / (x2 - x1) * np.pi/3) * (3) / 10 + (0 + 3) / 2 + 2*xvals**2
+y1, y2 = ygeneric[0], ygeneric[-1]  
+
+fig, ax = plt.subplots()
+
+ax.plot(xvals, ygeneric, label=r'Generic Path, $y(x)$', color='C0')
+ax.plot([x1, x2], [y1, y2], label='Shortest Path', color='C1', linestyle='--')
+ax.plot(x1, y1, 'C2o')  # Point 1
+ax.plot(x2, y2, 'C2o')  # Point 2
+
+# blank ticks
+ax.set_xticks([])  # Remove x ticks
+ax.set_yticks([])  # Remove y ticks
+
+# Set labels and title
+ax.set_xlabel('x')
+ax.set_ylabel('y')
+ax.set_title('Shortest Path Between Two Points in a Plane')
+# Add a legend to the plot
+ax.legend()
+# Show the plot
+plt.grid(True)  # Add grid for better readability
+plt.show()  # Display the plot
+```
+
+The blue solid line is the 'generic path' that connects the two points $s_1$ and $s_2$. The green dotted line is the solution that we expect to get when we ask, "what is the shortest path between these two points?" 
+
+### Setup of the Problem
+
+Let's take a generic segment of the path $ds$ and express it in terms of its differential elements:
+
+$$ds = \sqrt{dx^2 + dy^2}.$$
+
+The length of the path from $s_1$ to $s_2$ can be expressed as an integral:
+
+$$l = \int_{s_1}^{s_2} ds$$
+
+We want to minimize this length, $l$, which is the total length of the path. To do this, we are attempting to minimize the integral of $ds$ over the path. This is where the Calculus of Variations comes in.
+
+Let's write the expression for $ds$ in a more convenient form. We can factor out the $dx$ term:
+
+$$ds = \sqrt{dx^2 + dy^2} = dx \sqrt{1 + \left(\frac{dy}{dx}\right)^2} = dx\sqrt{1+y'(x)^2}$$
+
+where $y'(x) = \frac{dy}{dx}$ is the derivative of $y$ with respect to $x$. So the integral for the length of the path becomes:
+
+$$l = \int_{x_1}^{x_2} dx \sqrt{1 + y'(x)^2}.$$
+
+### Deriving the Euler–Lagrange equation
+
+In the beach problem we moved one point on the shore and measured how the travel time changed. Here we can bend the path anywhere between the endpoints. Pick a smooth function $\eta(x)$ that vanishes at both ends and form a family of paths
+
+$$Y_\alpha(x)=y(x)+\alpha\eta(x).$$
+
+The function $\eta$ specifies **where and how** to bend the path. The number $\alpha$ specifies **how much**. For example, $\eta(x)=(x-x_1)(x_2-x)$ bows the path in one direction for positive $\alpha$ and in the opposite direction for negative $\alpha$.
+
+Consider a general functional with integrand $f$. For each fixed choice of $\eta$, the functional becomes an ordinary function of one number.
+
+$$S(\alpha)=\int_{x_1}^{x_2} f(y+\alpha\eta,y'+\alpha\eta',x)\,dx.$$
+
+A stationary path satisfies $S'(0)=0$ for every allowed $\eta$. Apply the chain rule inside the integral. The first argument changes at rate $\eta$, the second at rate $\eta'$, and the coordinate $x$ stays fixed. Evaluate the partial derivatives at $(y,y',x)$.
+
+$$S'(0)=\int_{x_1}^{x_2}\left(\frac{\partial f}{\partial y}\eta+
+\frac{\partial f}{\partial y'}\eta'\right)dx.$$
+
+### Why integrate by parts?
+
+We want both terms to multiply the same freely chosen function $\eta$. Move the derivative from $\eta'$ onto its coefficient.
+
+$$
+\int_{x_1}^{x_2}\frac{\partial f}{\partial y'}\eta'\,dx
+=\left[\frac{\partial f}{\partial y'}\eta\right]_{x_1}^{x_2}
+-\int_{x_1}^{x_2}\frac{d}{dx}\left(\frac{\partial f}{\partial y'}\right)\eta\,dx.
+$$
+
+The boundary term vanishes because the endpoints are fixed. The endpoint slopes can still change. Combining terms now gives
+
+$$
+0=S'(0)=\int_{x_1}^{x_2}\left[\frac{\partial f}{\partial y}
+-\frac{d}{dx}\left(\frac{\partial f}{\partial y'}\right)\right]\eta\,dx.
+$$
+
+Suppose the continuous expression in brackets were positive at one interior point. It would stay positive in a small neighborhood. We could choose a smooth, positive bump there, zero everywhere else, and the integral would be positive. The same reasoning excludes a negative value. The bracket must vanish at every interior point.
+
+```{important}
+$$\dfrac{\partial f}{\partial y} - \dfrac{d}{dx}\left( \dfrac{\partial f}{\partial y'} \right) = 0.$$
+
+This is the **[Euler-Lagrange equation](https://en.wikipedia.org/wiki/Euler%E2%80%93Lagrange_equation)** for a 1D problem.
+```
+
++++
+
+### Back to the Shortest Path Example
+
+Now let's apply the Euler-Lagrange equation to our original problem of finding the shortest path between two points in a plane. We have:
+
+$$l = \int_{x_1}^{x_2} \sqrt{1 + y'(x)^2} dx.$$
+
+Here, we can identify our function $f$ as:
+
+$$f(y(x), y'(x), x) = \sqrt{1 + y'(x)^2}.$$
+
+Let's apply the Euler-Lagrange equation to this function. 
+
+$$\dfrac{\partial f}{\partial y} - \dfrac{d}{dx}\left( \dfrac{\partial f}{\partial y'} \right) = 0.$$
+
+We take the derivatives:
+
+$$\dfrac{\partial f}{\partial y} = 0$$
+
+since $f$ does not depend on $y$, only on $y'$. Now let's compute the second term:
+
+$$\dfrac{\partial f}{\partial y'} = \dfrac{\partial}{\partial y'}\left( \sqrt{1 + y'(x)^2} \right)$$
+$$\dfrac{\partial f}{\partial y'} = \dfrac{1}{2} \left(1 + y'(x)^2\right)^{-1/2} 2y'(x)$$
+$$\dfrac{\partial f}{\partial y'} = \frac{y'(x)}{\sqrt{1 + y'(x)^2}}.$$
+
+Let's put all this together:
+
+$$0 = \dfrac{\partial f}{\partial y} - \dfrac{d}{dx}\left( \dfrac{\partial f}{\partial y'} \right)$$
+$$0 = 0 - \dfrac{d}{dx}\left(\frac{y'(x)}{\sqrt{1 + y'(x)^2}}\right).$$
+
+This means that,
+
+$$\dfrac{d}{dx}\left(\frac{y'(x)}{\sqrt{1 + y'(x)^2}}\right) = 0$$
+
+This implies that:
+
+$$\frac{y'(x)}{\sqrt{1 + y'(x)^2}} = C = \textrm{a constant}.$$
+
+Or rearranging gives us:
+
+
+$$y'(x) = C\sqrt{1 + y'(x)^2}$$
+$$y'(x)^2 = C^2(1 + y'(x)^2)$$
+$$(1 - C^2)y'(x)^2 = C^2$$
+$$y'(x)^2 = \frac{C^2}{1 - C^2}$$
+$$y'(x) = \pm \sqrt{\frac{C^2}{1 - C^2}}$$
+
+
+So that, $y'(x)$ is a constant, call it $m$, which produces a linear solution.
+
+$$\dfrac{dy}{dx} = \sqrt{\frac{C^2}{1 - C^2}} = m$$
+
+Integrating gives us:
+
+$$y(x) = mx + b$$
+
+where $b$ is a constant of integration. This is the equation of a straight line!
+
+We can check this numerically: take the straight-line path $y(x)$ and add a family of perturbations $\alpha\eta(x)$ that vanish at the endpoints, then compute the length of each candidate path. The plot below confirms that the length is smallest exactly when $\alpha=0$, i.e., for the straight line itself.
+
+```{code-cell} ipython3
+:tags: [hide-input]
+
+import numpy as np
+import matplotlib.pyplot as plt
+plt.style.use('seaborn-v0_8-colorblind')
+
+x1, x2 = 0.0, 4.0
+y1, y2 = 1.0, 3.0
+
+def straight(x):
+    return y1 + (y2 - y1) * (x - x1) / (x2 - x1)
+
+def eta(x):
+    return np.sin(np.pi * (x - x1) / (x2 - x1))
+
+x = np.linspace(x1, x2, 400)
+
+def path_length(alpha):
+    y = straight(x) + alpha * eta(x)
+    dydx = np.gradient(y, x)
+    return np.trapezoid(np.sqrt(1 + dydx**2), x)
+
+alphas = np.linspace(-1.5, 1.5, 61)
+lengths = [path_length(a) for a in alphas]
+
+fig, axes = plt.subplots(1, 2, figsize=(11, 4.5))
+
+for a, color in zip([-1.0, -0.5, 0.0, 0.5, 1.0], ['C0', 'C1', 'C2', 'C3', 'C4']):
+    y = straight(x) + a * eta(x)
+    axes[0].plot(x, y, color=color, label=fr'$\alpha={a}$', lw=2 if a == 0 else 1)
+axes[0].set_xlabel('x')
+axes[0].set_ylabel('y')
+axes[0].set_title(r'Candidate Paths $Y(x) = y(x) + \alpha\eta(x)$')
+axes[0].legend(fontsize=8)
+axes[0].grid(True)
+
+axes[1].plot(alphas, lengths, 'C0-')
+axes[1].axvline(0, color='k', lw=1, linestyle='--')
+axes[1].plot(0, path_length(0), 'C1o', markersize=8, label=r'Straight line ($\alpha=0$)')
+axes[1].set_xlabel(r'$\alpha$')
+axes[1].set_ylabel(r'Path Length $l(\alpha)$')
+axes[1].set_title('Path Length vs. Perturbation Strength')
+axes[1].legend()
+axes[1].grid(True)
+
+plt.tight_layout()
+plt.show()
+```
+
++++
+
+## Example: Snell's Law
+
+Let's assume you are walking on the beach and need to get to a location in the water quickly. Where do you enter the water to minimize the time it takes to reach the location in the water? This is a classic problem in physics and can be solved using the Calculus of Variations.
+
+Consider the picture below where you can move at a speed $v_1$ on the shore and a speed $v_2$ in the water. We know that $v_1 > v_2$, so you can move faster on the shore than in the water. We aim to minimize the time it takes to reach the point $\langle x_2, y_2 \rangle$ in the water from point $\langle x_1, y_1 \rangle$ on the shore. We take the shoreline to be a line at $x = 0$. and the location we cross the shoreline is $\langle 0, y \rangle$.
+
+![Snell's Law Diagram](../images/notes/unit11/snells_shore.png)
+
+Notice the angle that we approach the shoreline at, $\theta_1$, and the angle that we approach the target in the water, $\theta_2$.
+
+The total time to travel from $\langle x_1, y_1 \rangle$ to $\langle 0, y \rangle$ and then to $\langle x_2, y_2 \rangle$ is:
+
+$$T = t_1 + t_2 = \dfrac{d_1}{v_1} + \dfrac{d_2}{v_2}$$
+
+where $d_1$ is the distance from $\langle x_1, y_1 \rangle$ to $\langle 0, y \rangle$, and $d_2$ is the distance from $\langle 0, y \rangle$ to $\langle x_2, y_2 \rangle$. We can write those distances in terms of the coordinates:
+
+$$d_1 = \sqrt{x_1^2 + (y - y_1)^2}$$
+$$d_2 = \sqrt{x_2^2 + (y_2 - y)^2}$$
+
+This gives us:
+
+$$T = \dfrac{\sqrt{x_1^2 + (y - y_1)^2}}{v_1} + \dfrac{\sqrt{x_2^2 + (y_2 - y)^2}}{v_2}.$$
+
+We want to minimize this time, $T$, by choosing the optimal point $y$ where we cross the shoreline. We compute the derivative of $T$ with respect to $y$ and set it to zero:
+
+$$\dfrac{dT}{dy} = 0$$
+
+
+$$\dfrac{dT}{dy} = \dfrac{1}{2}\dfrac{1}{v_1}\left(x_1^2 + (y-y_1)^2\right)^{-1/2}(2)(y-y_1) + \dfrac{1}{2}\dfrac{1}{v_2}\left(x_2^2 + (y_2-y)^2\right)^{-1/2}(-2)(y_2-y) = 0$$
+$$\dfrac{dT}{dy} = \dfrac{1}{v_1}\left(\dfrac{y-y_1}{\sqrt{x_1^2 + (y-y_1)^2}}\right) - \dfrac{1}{v_2}\left(\dfrac{y_2-y}{\sqrt{x_2^2 + (y_2-y)^2}}\right) = 0$$
+$$\dfrac{dT}{dy} = \dfrac{1}{v_1}\left(\dfrac{y-y_1}{d_1}\right) - \dfrac{1}{v_2}\left(\dfrac{y_2-y}{d_2}\right) = 0$$
+
+where the last step is just substituting in the expressions for $d_1$ and $d_2$. Notice that those expressions are related to the angles we defined earlier. We can rewrite the expression in terms of the angles $\theta_1$ and $\theta_2$:
+
+$$\sin(\theta_1) = \frac{y - y_1}{d_1}$$
+$$\sin(\theta_2) = \frac{y_2 - y}{d_2}$$
+
+This gives us:
+
+$$\dfrac{\sin(\theta_1)}{v_1} - \dfrac{\sin(\theta_2)}{v_2} = 0$$
+
+```{important}
+This is [**Snell's Law**](https://en.wikipedia.org/wiki/Snell%27s_law)! It tells us that the ratio of the sine of the angles to the velocities is constant. This is a classic result in optics, but it also applies to this problem of finding the shortest path in a plane.
+
+$$\dfrac{\sin(\theta_1)}{v_1} = \dfrac{\sin(\theta_2)}{v_2}$$
+```
+
+We can verify this directly by computing the total travel time $T$ for every possible crossing point $y$ and checking that the minimum indeed lands where Snell's Law is satisfied.
+
+```{code-cell} ipython3
+:tags: [hide-input]
+
+import numpy as np
+import matplotlib.pyplot as plt
+plt.style.use('seaborn-v0_8-colorblind')
+
+x1, y1 = 3.0, 4.0   # point on the beach
+x2, y2 = 4.0, -2.0  # point in the water
+v1, v2 = 5.0, 2.0   # speed on the beach and in the water
+
+y = np.linspace(y2 - 2, y1 + 2, 400)
+d1 = np.sqrt(x1**2 + (y - y1)**2)
+d2 = np.sqrt(x2**2 + (y2 - y)**2)
+T = d1 / v1 + d2 / v2
+
+y_min = y[np.argmin(T)]
+
+fig, ax = plt.subplots(figsize=(7, 4.5))
+ax.plot(y, T, 'C0-')
+ax.plot(y_min, T.min(), 'C1o', markersize=8, label=fr'Minimum at $y={y_min:.2f}$')
+ax.set_xlabel('Crossing Point $y$')
+ax.set_ylabel('Total Travel Time $T$')
+ax.set_title('Travel Time vs. Shoreline Crossing Point')
+ax.legend()
+ax.grid(True)
+plt.tight_layout()
+plt.show()
+```
+
++++
+
+## Example: Brachistochrone Problem
+
+The [Brachistochrone problem](https://en.wikipedia.org/wiki/Brachistochrone_problem) is a classic problem in the Calculus of Variations. It asks the question: "What is the shape of the curve that a bead will follow under the influence of gravity to reach the bottom in the shortest time?"  Here's a great video from [Steven Strogatz](https://en.wikipedia.org/wiki/Steven_Strogatz) that explains the problem and its solution.
+
+[![Youtube Video on the Brachistochrone Problem](../images/notes/unit11/brachistochrone-problem-video.avif)](https://www.youtube.com/watch?v=Cld0p3a43fU)
+
+Source: <https://www.youtube.com/watch?v=Cld0p3a43fU>
+
+The setup is below, there's two points separated by a distance vertically and horizontally. What shape should we make a track so that a bead will slide down it in the shortest time?
+
+![The Brachistochrone Problem](../images/notes/unit11/brachistochrone.png)
+
++++
+
+The time it takes for the bead to slide down the curve is given by:
+
+$$T = \int_{1}^{2} \dfrac{ds}{v}$$
+
+where $ds$ is the differential arc length along the curve, and $v$ is the velocity of the bead at that point. The generic step is the same as before:
+
+$$ds = \sqrt{dx^2 + dy^2}.$$
+
+#### Velocity of the Bead
+
+What about $v$? Because the bead is moving under the influence of gravity, we can use conservation of energy to find the velocity. Note that we don't model the rolling of the bead, just the motion down the track. We also neglect all frictional forces. This is a major simplification, but it will give us an analytical solution.
+
+$$\Delta K + \Delta U = 0$$
+
+If the bead starts from rest, then $v_i = 0$, and we can write:
+
+$$\dfrac{1}{2}mv^2 - \dfrac{1}{2}m(0)^2 + mg(\Delta y) = 0,$$
+
+$$v = \sqrt{2g\Delta y}$$
+
+where $\Delta y = y_1 - y_2 > 0$. This is the change in height of the bead as it rolls down the track. We can express this in terms of the coordinates of the two points, $y_1$ and $y_2$.
+
+Let's move the origin to the top of the track and measure $+y$ downwards. Thus, for any point on the track, we have:
+
+$$v = \sqrt{2gy}.$$
+
+We can now write the integral again,
+
+$$T = \int_{1}^{2} \dfrac{ds}{v} = \int_{1}^{2} \dfrac{\sqrt{dx^2 + dy^2}}{\sqrt{2gy}}.$$
+
+We notice that we can factor out a $dy$ term from the square root in the numerator:
+
+$$\sqrt{dx^2 + dy^2} = dy\sqrt{\left(\frac{dx}{dy}\right)^2 + 1} = dy \sqrt{x'^2 + 1}$$
+
+where $x' = \frac{dx}{dy}$. This gives us:
+
+$$T = \dfrac{1}{\sqrt{2g}}\int_{0}^{y_2} dy \dfrac{\sqrt{x'^2 + 1}}{\sqrt{y}}.$$
+
+We can identify our function $f$ as:
+
+$$f(x,x',y) = f(x',y) = \dfrac{\sqrt{x'^2 + 1}}{\sqrt{y}}.$$
+
+Because $f$ does not depend on $x$, $\partial f/\partial x = 0$. So that the Euler-Lagrange equation simplifies to:
+
+$$\dfrac{d}{dy}\left(\dfrac{\partial f}{\partial x'}\right) = 0.$$
+
+Or that this partial derivative must be a constant:
+
+$$\dfrac{\partial f}{\partial x'} = \textrm{a constant},$$
+
+$$\dfrac{\partial f}{\partial x'} = \dfrac{x'}{\sqrt{x'^2 + 1}\sqrt{y}} = \sqrt{C},$$
+
+where $C$ is a constant. We square both sides to get:
+
+$$\dfrac{x'^2}{(x'^2 + 1)y} = C.$$
+
+Knowing the solution ahead of time, we choose the constant $C = \frac{1}{2a}$. This gives us:
+
+$$\dfrac{x'^2}{(x'^2 + 1)y} = \frac{1}{2a}.$$
+
+Some more algebra gives us:
+
+$$2ax'^2 = y(x'^2 + 1),$$
+$$(2a - y)x'^2 = y,$$
+$$x'^2 = \frac{y}{2a - y},$$
+
+where $x' = \frac{dx}{dy}$. We can now integrate this to find the shape of the curve:
+
+$$x = \int \sqrt{\frac{y}{2a - y}} dy.$$
+
+This integral will give us the shape of the curve $x(y)$, but to solve it we need to use a substitution. 
+
+Let $y = a(1 - \cos(\theta))$. Thus, $dy = a\sin(\theta)d\theta$. This gives us:
+
+$$x(y(\theta)) = \int \sqrt{\frac{y(\theta)}{2a - y(\theta)}} dy$$
+$$x(y(\theta)) = \int \sqrt{\frac{a(1 - \cos(\theta))}{2a - a(1 - \cos(\theta))}} a\sin(\theta)d\theta$$
+$$x(y(\theta)) = a \int \sqrt{\frac{(1-\cos\theta)}{(1+\cos\theta)}} \sin(\theta)d\theta.$$
+
+Note that $\sin \theta = \sqrt{1 - \cos^2 \theta} = \sqrt{(1 - \cos\theta)(1 + \cos\theta)}$. This allows us to simplify the integral:
+
+$$x(y(\theta)) = a \int \sqrt{\frac{(1-\cos\theta)^2(1+\cos\theta)}{(1+\cos\theta)}} d\theta$$
+$$x(y(\theta)) = a \int \sqrt{(1 - \cos\theta)^2} d\theta$$
+$$x(y(\theta)) = a \int (1 - \cos\theta) d\theta$$
+$$x(y(\theta)) = a \left(\theta - \sin(\theta)\right) + C$$
+
+where $C$ is a constant of integration. 
+
+With initial conditions $x(0) = 0$ when $y(0) = 0$ at $t=0$ and $\theta = 0$, we find that $C = 0$. So the solution is:
+
+$$x(\theta) = a\left(\theta - \sin(\theta)\right)$$
+$$y(\theta) = a(1 - \cos(\theta)).$$
+
+This is the "cycloid" curve that the bead will follow to minimize the time it takes to slide down the track. We can plot this curve to visualize it.
+
+What is so interesting about this curve is that it is [isochronous](https://en.wikipedia.org/wiki/Isochronous), meaning that all beads released from rest at any point on the curve will reach the bottom at the same time, regardless of where they start.
+
+```{code-cell} ipython3
+:tags: [hide-input]
+
+## Plot a cycloid path for comparison
+## $$x(\theta) = a\left(\theta - \sin(\theta)\right)$$
+## $$y(\theta) = a(1 - \cos(\theta)).$$
+
+import numpy as np
+import matplotlib.pyplot as plt
+plt.style.use('seaborn-v0_8-colorblind')
+
+# Cycloid parameters
+a = 1  # Radius of the rolling circle
+theta = np.linspace(0, 3/2 * np.pi, 1000)  # Parameter for the cycloid
+
+# Cycloid equations
+x_cycloid = a * (theta - np.sin(theta))
+y_cycloid = -a * (1 - np.cos(theta))
+
+# Create the plot
+fig, ax = plt.subplots(figsize=(10, 4))  # Create a new figure and axis
+ax.plot(x_cycloid, y_cycloid, color='C0')
+ax.plot(0, 0, 'C1o', label='Start')  # Starting point of the cycloid
+ax.plot(x_cycloid[-1], y_cycloid[-1], 'C2o', label='End')  # Ending point of the cycloid
+
+# Set labels and title
+ax.set_xlabel('x')
+ax.set_ylabel('y')
+ax.set_title('Cycloid Path')
+
+ax.legend()  # Add a legend to the plot
+
+# Show the plot
+plt.grid(True)  # Add grid for better readability
+plt.show()  # Display the plot
+```
+
++++
+
+(summary-12)=
+## Summary
+
+```{important} Key takeaways
+A stationary path has zero first variation for every allowed perturbation. Fixed endpoints make the boundary term vanish.
+```
+
+```{exercise} Check your understanding
+:label: ex:11:variation
+
+On $0\le x\le 1$, which perturbation preserves both endpoints of a path, $\eta=x$ or $\eta=x(1-x)$?
+```
+
+```{solution} ex:11:variation
+:label: sol:11:variation
+:class: dropdown
+
+Only $x(1-x)$ vanishes at both ends. Adding even a small multiple of $x$ moves the endpoint at $x=1$.
+```

@@ -14,26 +14,26 @@ for the full acknowledgment.
 ## Generated and authored course figures
 
 Unless a row below says otherwise, diagrams and plots under
-`content/images/notes/` and `content/images/activities/` are course materials
+`images/notes/` and `images/activities/` are course materials
 for this edition (hand-drawn diagrams, Matplotlib outputs, and similar) and
 are covered by the book content license.
 
 | Asset / use | Creator / source | License |
 | --- | --- | --- |
-| Course diagrams and plots in `content/images/notes/` | Modern Classical Mechanics authors | CC-BY-NC-4.0 |
-| Activity diagrams in `content/images/activities/` | Modern Classical Mechanics authors (unless a caption says otherwise) | CC-BY-NC-4.0 |
+| Course diagrams and plots in `images/notes/` | Modern Classical Mechanics authors | CC-BY-NC-4.0 |
+| Activity diagrams in `images/activities/` | Modern Classical Mechanics authors (unless a caption says otherwise) | CC-BY-NC-4.0 |
 | Site marks `images/logo.svg`, `images/logo-dark.svg`, `images/favicon.svg` | QuadriviumPress | MIT |
 
 ## Third-party figures
 
 | Asset | Page | Creator / source | Notes |
 | --- | --- | --- | --- |
-| `content/images/notes/unit1/modern-physics-fields.png` | Unit 1 start | [Wikimedia Commons — Modernphysicsfields.svg](https://commons.wikimedia.org/wiki/File:Modernphysicsfields.svg) | Credited on the page; retain upstream license terms |
-| Book-cover thumbnails (`dyson.png`, `gleick.png`, `levy.png`) | Unit 2 start | Publisher / author cover art | Used to identify recommended readings; not redistributed as standalone works |
+| `images/notes/unit1/modern-physics-fields.png` | Chapter 1 | [Wikimedia Commons — Modernphysicsfields.svg](https://commons.wikimedia.org/wiki/File:Modernphysicsfields.svg) | Credited on the page; retain upstream license terms |
+| Book-cover thumbnails (`dyson.png`, `gleick.png`, `levy.png`) | Chapter 2 | Publisher / author cover art | Used to identify recommended readings; not redistributed as standalone works |
 
 ## Video thumbnails and linked media
 
-YouTube thumbnail JPEGs under `content/images/` are captured for inline
+YouTube thumbnail JPEGs under `images/` are captured for inline
 previews that link to the original videos. Rights remain with the video
 creators; the book only links out. Prefer the `Source:` line on each page when
 present.
@@ -59,7 +59,7 @@ present.
 | `notes/unit7/nonlinear-system-phase-portraits.avif` | https://www.youtube.com/watch?v=vBwyD4JJlSs |
 | `notes/unit8/surprising-secret-of-synchronization.avif` | https://www.youtube.com/watch?v=t-_VPRCtiUg |
 | `notes/unit9/tacoma-narrows-bridge-collapse.avif` | https://www.youtube.com/watch?v=mXTSnZgrfxM |
-| `notes/unit10/A_Trajectory_Through_Phase_Space_in_a_Lorenz_Attractor.gif` | Currently commented out in Unit 10 start; keep or remove before treating as active figure |
+| `notes/unit10/A_Trajectory_Through_Phase_Space_in_a_Lorenz_Attractor.gif` | Currently commented out in Chapter 11; keep or remove before treating as active figure |
 | `notes/unit11/brachistochrone-problem-video.avif` | https://www.youtube.com/watch?v=Cld0p3a43fU |
 | `notes/unit11/minimal-surfaces-and-calculus-of-variations.avif` | https://www.youtube.com/watch?v=8SABptOYUVk |
 | `notes/unit12/principle-of-least-action.avif` | https://www.youtube.com/watch?v=Q_CQDSlmboA |

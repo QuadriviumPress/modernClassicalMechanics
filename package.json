@@ -1,5 +1,5 @@
 {
-  "name": "modernClassicalMechanics",
+  "name": "modern-classical-mechanics",
   "version": "1.0.0",
   "private": true,
   "description": "MyST textbook on modern classical mechanics",
@@ -10,19 +10,26 @@
     "npm": ">=11 <12"
   },
   "scripts": {
+    "prepare": "node scripts/legacy-links.mjs",
     "start": "myst start",
     "build": "myst-tools site --strict --execute",
-    "verify": "myst-tools verify && myst-tools structure",
-    "deploy": "npm run verify && myst-tools site --strict --execute",
+    "verify": "myst-tools verify && myst-tools structure && npm run check:project",
+    "deploy": "myst-tools export-metadata prepare modernClassicalMechanics && npm run verify && myst-tools site --check-links --execute",
     "check": "npm run verify && myst-tools site --strict --check-links --execute",
     "build:exports": "scripts/build-exports.sh all",
     "build:pdf": "scripts/build-exports.sh pdf",
-    "build:docx": "scripts/build-exports.sh docx"
+    "build:docx": "scripts/build-exports.sh docx",
+    "check:project": "node scripts/verify-course.mjs && node scripts/legacy-links.mjs",
+    "postbuild:exports": "python3 scripts/check-exports.py",
+    "postbuild:pdf": "python3 scripts/check-exports.py pdf",
+    "postbuild:docx": "python3 scripts/check-exports.py"
   },
   "devDependencies": {
     "mystmd": "1.15.0",
     "sharp": "0.35.6",
     "yaml": "2.9.1",
-    "@quadriviumpress/myst-tools": "2.15.1"
+    "@quadriviumpress/myst-media": "1.4.0",
+    "@quadriviumpress/myst-tools": "2.15.1",
+    "fflate": "0.8.4"
   }
 }
