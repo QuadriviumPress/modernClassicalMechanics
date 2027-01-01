@@ -19,6 +19,11 @@ kernelspec:
 
 +++
 
+```{tip} As you read
+:class: qp-chapter
+
+Double the initial displacement of a linear oscillator. Compare the two periods and peak speeds.
+```
 
 We continue our study of physics phenomena that exhibits recurrent or periodic behavior. Some systems repeat their motion in a regular pattern, and we call them oscillators. 
 

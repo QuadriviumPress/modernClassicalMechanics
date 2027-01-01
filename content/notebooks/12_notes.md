@@ -19,7 +19,11 @@ kernelspec:
 
 +++
 
+```{tip} As you read
+:class: qp-chapter
 
+Write the kinetic and potential energies in one generalized coordinate. Check the dimensions of both terms.
+```
 
 +++
 

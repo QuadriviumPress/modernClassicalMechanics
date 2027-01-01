@@ -19,6 +19,12 @@ kernelspec:
 
 +++
 
+```{tip} As you read
+:class: qp-chapter
+
+Reverse the velocity in a drag model. Check which force terms change direction.
+```
+
 As you might have noticed in the last few units, our principal work is using models to develop equations of motion. Those equations of motion can then be analyzed, integrated, and plotted to understand the behavior of the system. In this unit, we will focus on the equations of motion for a few different systems. 
 
 We will set up the equations of motion for a 2D quadratic drag system and show it's intractable analytically. Here is where our use of [Euler-Cromer integration] can get us out of trouble. We will also develop the analytical solution to the 2D drag case when the drag is linear, which will show us how to solve these problems and compare them things we know.We will then quickly introduce two additional systems that are very common "base models" for more complex systems: (1) the gravitational bound planet system (a proxy for other central force systems) and (2) the simple harmonic oscillator (a common proxy for many oscillatory systems).

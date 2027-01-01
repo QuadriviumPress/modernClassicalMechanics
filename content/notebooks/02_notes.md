@@ -19,6 +19,12 @@ kernelspec:
 
 +++
 
+```{tip} As you read
+:class: qp-chapter
+
+Predict the shape of a position graph from its derivative. Compare your sketch with a numerical plot.
+```
+
 We need a few things to get us started with making models of classical phenomenon. A few of those topics might be familiar to you; things like vectors, and derivatives. But we'll also need to introduce some new concepts, like the concept of [Discretization](https://en.wikipedia.org/wiki/Discretization). In particular, we will introduce a powerful method for solving all forms of Differential Equations -- Euler-Cromer Integration. We start by introducing the concept of Euler Discretization, and then we'll move on to Euler-Cromer Integration later in the course.
 
 +++

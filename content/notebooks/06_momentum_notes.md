@@ -19,6 +19,11 @@ kernelspec:
 
 +++
 
+```{tip} As you read
+:class: qp-chapter
+
+Choose a system boundary. Identify which impulses and torques cross it before testing conservation.
+```
 
 +++
 

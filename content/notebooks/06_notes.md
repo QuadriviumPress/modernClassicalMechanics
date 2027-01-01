@@ -19,6 +19,12 @@ kernelspec:
 
 +++
 
+```{tip} As you read
+:class: qp-chapter
+
+Sketch a potential well. Displace the particle slightly to either side and predict the force direction.
+```
+
 +++
 
 You have likely already heard of the concept of stability in other classes or contexts. The idea that something is "stable" is a well understood concept in everyday language, but here we mean to put some precision on the statement. 

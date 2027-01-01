@@ -19,6 +19,11 @@ kernelspec:
 
 +++
 
+```{tip} As you read
+:class: qp-chapter
+
+Count independent coordinates before writing the Lagrangian. Which constraint has already been built into your choice?
+```
 
 +++
 

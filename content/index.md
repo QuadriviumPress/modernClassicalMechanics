@@ -8,6 +8,34 @@ Modern Classical Mechanics is an open, computational, project-based course in cl
 
 Begin with [What is Classical Physics?](notebooks/01_start.md), then compare your ideas with the [Unit 1 notes](notebooks/01_notes.md). Use the [homework sets](#course-homework) to apply the methods to new systems.
 
+## Quick review
+
+Try each question before opening it. Follow the link inside to review the topic.
+
+```{admonition} A model takes 100 equal steps. How many steps cover the same time if you halve the step size?
+:class: dropdown qp-review
+
+Take 200 steps. Compare the two trajectories at matching times to see how sensitive the result is to the step size.
+
+[Review Euler steps](notebooks/03_notes.md)
+```
+
+```{admonition} Can two trajectories of the same autonomous system cross at a point and then diverge?
+:class: dropdown qp-review
+
+If the equations give a unique evolution from each state, the two paths must share the same future. A crossing in a projection can hide differences in other coordinates.
+
+[Review phase space](notebooks/07_notes.md)
+```
+
+```{admonition} Why can small periodic pushes build up a large oscillation?
+:class: dropdown qp-review
+
+A push in the direction of motion adds energy. Near resonance, successive pushes can keep adding energy until losses balance the input.
+
+[Review driven oscillations](notebooks/09_notes.md)
+```
+
 +++
 
 ## What's in the book
