@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-04) · [Problem set 3](../problems/set-03.md)
+[Chapter summary](#summary-04) · [Problem set 3](../problems/set-03.md) · [Before you move on](#check-04)
 
 +++
 
@@ -612,3 +612,10 @@ A projectile has velocity components $(3,4)$ m/s. Gravity acts vertically and dr
 
 The speed drops from 5 to 3 m/s. The horizontal factor $v_x$ stays fixed, so the new drag component is $3/5$ of its original value.
 ```
+
+(check-04)=
+## Before you move on
+
+Check a numerical trajectory against a case with constant acceleration.
+
+Next · [Work and Energy](ch-05-work-and-energy.md)

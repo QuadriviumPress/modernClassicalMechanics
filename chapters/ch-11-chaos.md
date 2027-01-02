@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-11) · [Problem set 7](../problems/set-07.md)
+[Chapter summary](#summary-11) · [Problem set 7](../problems/set-07.md) · [Before you move on](#check-11)
 
 +++
 
@@ -613,3 +613,10 @@ Two integrations of the same initial state disagree after a long time. Does that
 
 No. The difference could come from numerical error. First test smaller steps or tighter tolerances, then perturb the initial state deliberately and compare the growth of the separation over a resolved time interval.
 ```
+
+(check-11)=
+## Before you move on
+
+How can you distinguish sensitivity to initial conditions from a time step error?
+
+Next · [Calculus of Variations](ch-12-calculus-of-variations.md)

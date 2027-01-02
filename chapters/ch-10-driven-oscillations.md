@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-10) · [Problem set 7](../problems/set-07.md)
+[Chapter summary](#summary-10) · [Problem set 7](../problems/set-07.md) · [Before you move on](#check-10)
 
 +++
 
@@ -397,6 +397,7 @@ The second result is a [resonance](https://en.wikipedia.org/wiki/Resonance) effe
 
 ![Resonance Sketch](../images/notes/unit9/resonance.png)
 
+(quick-review-3)=
 ### Achieving Resonance
 
 There's two ways that we can approach this. Let's focus on the denominator of the amplitude equation:
@@ -493,3 +494,10 @@ Two runs have the same sinusoidal drive and positive damping but different initi
 
 Subtract the equations. The drive cancels, leaving a free damped oscillator for the difference. Its amplitude decays to zero.
 ```
+
+(check-10)=
+## Before you move on
+
+Predict how more damping will change the resonance curve, then test your prediction.
+
+Next · [Chaotic Dynamics](ch-11-chaos.md)

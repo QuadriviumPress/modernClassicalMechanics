@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-07) · [Problem set 5](../problems/set-05.md)
+[Chapter summary](#summary-07) · [Problem set 5](../problems/set-05.md) · [Before you move on](#check-07)
 
 +++
 
@@ -442,3 +442,10 @@ For $U(x)=ax^4$ with $a>0$, is the origin stable even though $U''(0)=0$?
 
 Yes. The force $-4ax^3$ points toward the origin on either side. The potential has a strict minimum there.
 ```
+
+(check-07)=
+## Before you move on
+
+Perturb an equilibrium in both directions. What indicates stability?
+
+Next · [Nonlinear Dynamics and Phase Space](ch-08-nonlinear-dynamics.md)

@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-01) · [Problem set 1](../problems/set-01.md)
+[Chapter summary](#summary-01) · [Problem set 1](../problems/set-01.md) · [Before you move on](#check-01)
 
 +++
 
@@ -437,3 +437,10 @@ A crate slides east while a rope pulls it west. Friction is negligible. Which wa
 
 West. The floor balances the weight, leaving the rope as the only horizontal force. The crate slows while it still moves east.
 ```
+
+(check-01)=
+## Before you move on
+
+Draw the force diagram behind one update of your model.
+
+Next · [Computing and Mathematical Tools](ch-02-computing-and-mathematics.md)

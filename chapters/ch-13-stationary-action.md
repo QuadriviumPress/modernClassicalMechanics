@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-13) · [Problem set 8](../problems/set-08.md)
+[Chapter summary](#summary-13) · [Problem set 8](../problems/set-08.md) · [Before you move on](#check-13)
 
 +++
 
@@ -576,3 +576,10 @@ What happens to a trajectory if a constant $C$ is added to the potential over a 
 
 The action shifts by $-C(t_f-t_i)$ for every trial path. Their variations are unchanged, so the same path remains stationary.
 ```
+
+(check-13)=
+## Before you move on
+
+What would you plot to test whether the action is stationary near a trial path?
+
+Next · [Lagrangian Mechanics](ch-14-lagrangian-mechanics.md)

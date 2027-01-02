@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-03) · [Problem set 2](../problems/set-02.md)
+[Chapter summary](#summary-03) · [Problem set 2](../problems/set-02.md) · [Before you move on](#check-03)
 
 +++
 
@@ -527,3 +527,10 @@ A falling object experiences linear drag of magnitude $bv$. If you double $b$ wh
 
 Balance the forces to get $mg=bv_{\rm t}$. Doubling $b$ halves $v_{\rm t}$. A simulated trajectory should approach this new limit.
 ```
+
+(check-03)=
+## Before you move on
+
+Which observation would tell you that a simplifying assumption has failed?
+
+Next · [Equations of Motion and Drag](ch-04-equations-of-motion.md)

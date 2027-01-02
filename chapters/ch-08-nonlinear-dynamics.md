@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-08) · [Problem set 5](../problems/set-05.md)
+[Chapter summary](#summary-08) · [Problem set 5](../problems/set-05.md) · [Before you move on](#check-08)
 
 +++
 
@@ -77,6 +77,7 @@ Differential equations are the language of classical mechanics. They describe ho
 
 Source: <https://www.youtube.com/watch?v=p_di4Zn4wz4>
 
+(quick-review-2)=
 ## Phase Portraits
 
 A [phase portrait](https://en.wikipedia.org/wiki/Phase_portrait) collects possible trajectories in a space whose coordinates specify the state. For a pendulum, plot angular velocity against angle. For a cart, plot velocity against position. Time runs along each curve in the direction of the arrows.
@@ -653,3 +654,10 @@ For $\dot x=v$ and $\dot v=-x-v$, which way does the phase trajectory move at $(
 
 The derivative is $(0,-2)$. The trajectory moves straight down in the phase plane, toward negative velocity. The particle is turning around.
 ```
+
+(check-08)=
+## Before you move on
+
+Sketch two nearby trajectories in phase space and explain what their separation tells you.
+
+Next · [Oscillations](ch-09-oscillations.md)

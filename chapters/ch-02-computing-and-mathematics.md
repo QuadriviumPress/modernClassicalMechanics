@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-02) · [Problem set 1](../problems/set-01.md)
+[Chapter summary](#summary-02) · [Problem set 1](../problems/set-01.md) · [Before you move on](#check-02)
 
 +++
 
@@ -115,6 +115,7 @@ We need a few things to get us started with making models of classical phenomeno
 
 +++
 
+(quick-review-1)=
 ## Euler Discretization
 
 Another useful formulation of Classical Mechanics uses discrete points in time to make approximate predictions of the motion. This is called the [Euler Method](https://en.wikipedia.org/wiki/Euler_method). The Euler Method is a simple numerical method to solve ordinary differential equations. The method is based on the idea of approximating the derivative of a function by a finite difference.
@@ -426,3 +427,10 @@ A cart starts at $x=2$ m with $v=3$ m/s and constant acceleration $-4$ m/s$^2$. 
 
 The position becomes $2+3(0.5)=3.5$ m and the velocity becomes $3-4(0.5)=1$ m/s. Using the new velocity in the position update would give a different method.
 ```
+
+(check-02)=
+## Before you move on
+
+Halve the time step and compare the predictions at the same final time.
+
+Next · [Mathematical Modeling](ch-03-mathematical-modeling.md)

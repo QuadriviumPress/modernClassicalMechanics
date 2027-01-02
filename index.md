@@ -4,6 +4,10 @@ A camera catches a ball at the top of its flight. Where will it be five frames l
 
 +++ { "tags": ["no-pdf"] }
 
+## Who this book is for
+
+Students who know introductory mechanics and calculus can use the notebooks to compare mathematical models with simulated motion. Familiarity with vectors and basic Python helps when you change a model and test its predictions.
+
 ## Start reading
 
 Begin with [Chapter 1, Introduction to Classical Mechanics](chapters/ch-01-classical-mechanics.md), or use the [preface](front/preface.md) to find a chapter and its [problem set](#course-homework).
@@ -17,7 +21,7 @@ Try each question before opening it. Follow the link inside to review the topic.
 
 Take 200 steps. Compare the two trajectories at matching times to see how sensitive the result is to the step size.
 
-[Review Euler steps](chapters/ch-02-computing-and-mathematics.md)
+[Review Euler time steps](chapters/ch-02-computing-and-mathematics.md#quick-review-1)
 ```
 
 ```{admonition} Can two trajectories of the same autonomous system cross at a point and then diverge?
@@ -25,7 +29,7 @@ Take 200 steps. Compare the two trajectories at matching times to see how sensit
 
 If the equations give a unique evolution from each state, the two paths must share the same future. A crossing in a projection can hide differences in other coordinates.
 
-[Review phase space](chapters/ch-08-nonlinear-dynamics.md)
+[Review phase portraits](chapters/ch-08-nonlinear-dynamics.md#quick-review-2)
 ```
 
 ```{admonition} Why can small periodic pushes build up a large oscillation?
@@ -33,7 +37,7 @@ If the equations give a unique evolution from each state, the two paths must sha
 
 A push in the direction of motion adds energy. Near resonance, successive pushes can keep adding energy until losses balance the input.
 
-[Review driven oscillations](chapters/ch-10-driven-oscillations.md)
+[Review resonance in a driven oscillator](chapters/ch-10-driven-oscillations.md#quick-review-3)
 ```
 
 ## Downloadable editions

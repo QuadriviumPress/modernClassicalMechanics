@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-14) · [Problem set 8](../problems/set-08.md)
+[Chapter summary](#summary-14) · [Problem set 8](../problems/set-08.md) · [Before you move on](#check-14)
 
 +++
 
@@ -492,3 +492,8 @@ A cord moves at speed $v$ without slipping on a pulley of radius $R$ and moment 
 
 The angular speed is $v/R$, so the pulley contributes $I v^2/(2R^2)$. Matching this to $mv^2/2$ gives an effective mass $I/R^2$.
 ```
+
+(check-14)=
+## Before you move on
+
+Choose a generalized coordinate and check the resulting equation in a simple limit.

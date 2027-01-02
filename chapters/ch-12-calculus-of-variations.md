@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-12) · [Problem set 8](../problems/set-08.md)
+[Chapter summary](#summary-12) · [Problem set 8](../problems/set-08.md) · [Before you move on](#check-12)
 
 +++
 
@@ -570,3 +570,10 @@ On $0\le x\le 1$, which perturbation preserves both endpoints of a path, $\eta=x
 
 Only $x(1-x)$ vanishes at both ends. Adding even a small multiple of $x$ moves the endpoint at $x=1$.
 ```
+
+(check-12)=
+## Before you move on
+
+Sketch two nearby paths with the same endpoints. Which quantity do you compare?
+
+Next · [Stationary Action](ch-13-stationary-action.md)

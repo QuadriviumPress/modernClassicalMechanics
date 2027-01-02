@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-06) · [Problem set 4](../problems/set-04.md)
+[Chapter summary](#summary-06) · [Problem set 4](../problems/set-04.md) · [Before you move on](#check-06)
 
 +++
 
@@ -469,3 +469,10 @@ A satellite feels only gravity from a fixed central mass. Can its linear momentu
 
 Yes. Gravity changes the momentum vector, but its line of action passes through the origin. The torque $\vec r\times\vec F$ therefore vanishes.
 ```
+
+(check-06)=
+## Before you move on
+
+Compare total momentum before and after an interaction. Which external impulse could account for a difference?
+
+Next · [Equilibrium and Stability](ch-07-equilibrium-and-stability.md)

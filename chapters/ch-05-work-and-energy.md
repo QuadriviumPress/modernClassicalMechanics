@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-05) · [Problem set 4](../problems/set-04.md)
+[Chapter summary](#summary-05) · [Problem set 4](../problems/set-04.md) · [Before you move on](#check-05)
 
 +++
 
@@ -650,3 +650,10 @@ A spring pulls a mass from $x=A$ through the origin to $x=-A$. How much work doe
 
 Zero. The spring energy $kx^2/2$ is the same at both ends. Positive work on the way to the origin cancels negative work on the way out.
 ```
+
+(check-05)=
+## Before you move on
+
+Plot kinetic and potential energy together. Which changes should cancel in a conservative model?
+
+Next · [Linear and Angular Momentum](ch-06-momentum.md)

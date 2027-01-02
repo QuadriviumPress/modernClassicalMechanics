@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-09) · [Problem set 6](../problems/set-06.md)
+[Chapter summary](#summary-09) · [Problem set 6](../problems/set-06.md) · [Before you move on](#check-09)
 
 +++
 
@@ -721,3 +721,10 @@ Two identical springs carry equal masses. Release one mass from rest at $A$ and 
 
 Both take a quarter period. Since $v_{\max}=\omega A$, the second mass crosses equilibrium three times as fast.
 ```
+
+(check-09)=
+## Before you move on
+
+How would you extract a period from a simulated time series?
+
+Next · [Driven Oscillations and Resonance](ch-10-driven-oscillations.md)
