@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-04-equations-of-motion.pdf
+    title: Download chapter PDF
+    static: true
 jupytext:
   text_representation:
     extension: .md

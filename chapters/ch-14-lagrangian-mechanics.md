@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-14-lagrangian-mechanics.pdf
+    title: Download chapter PDF
+    static: true
 jupytext:
   text_representation:
     extension: .md

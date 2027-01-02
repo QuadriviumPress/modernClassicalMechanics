@@ -93,3 +93,19 @@ Book content is licensed under
 [CC BY-NC 4.0](LICENSE-CONTENT.md). Scripts, PWA assets, templates, and other
 repository tooling are available under the [MIT License](LICENSE). See
 [SOURCES.md](SOURCES.md) for lineage and figure attribution.
+
+## Individual chapter PDFs
+
+With the full PDF in `exports/` (from `npm run build:pdf` or the Exports
+artifact), run the following in a Python virtual environment before building
+the site.
+
+```sh
+python3 -m pip install PyMuPDF==1.26.7 PyYAML==6.0.3
+npm run build:chapters
+npm run build
+```
+
+Each chapter keeps the book's printed page numbers and includes its attribution
+page. Pages deployment runs the extraction automatically when a compatible
+book PDF is available.

@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-12-calculus-of-variations.pdf
+    title: Download chapter PDF
+    static: true
 jupytext:
   text_representation:
     extension: .md

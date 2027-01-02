@@ -1,4 +1,8 @@
 ---
+downloads:
+  - file: ../exports/ch-02-computing-and-mathematics.pdf
+    title: Download chapter PDF
+    static: true
 jupytext:
   text_representation:
     extension: .md
