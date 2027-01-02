@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-07) · [Problem set 5](../problems/set-05.md) · [Before you move on](#check-07)
+[Chapter summary](#summary-07) · [Problem set 5](../problems/set-05.md) · [Testing stability by curvature](#worked-07) · [Before you move on](#check-07)
 
 +++
 
@@ -442,6 +442,27 @@ For $U(x)=ax^4$ with $a>0$, is the origin stable even though $U''(0)=0$?
 
 Yes. The force $-4ax^3$ points toward the origin on either side. The potential has a strict minimum there.
 ```
+
+(worked-07)=
+## Testing stability by curvature
+
+**Quick reference** — At a stationary point of a smooth one-dimensional potential, positive curvature gives a local minimum and negative curvature a local maximum.
+
+```{admonition} Worked example
+**Problem** — In scaled units, where is $U(x)=x^4-2x^2$ stable?
+
+**Strategy** — Find the zeros of the slope and test the sign of the curvature.
+
+**Solution** — The slope $4x(x^2-1)$ vanishes at zero and at $\pm1$. The curvature $12x^2-4$ is negative at zero and positive at both outer points.
+
+**Check** — A small displacement from zero lowers the potential, consistent with instability.
+```
+
+```{warning} Common mistake
+A vanishing force identifies equilibrium. You still need to test how the force responds to displacement.
+```
+
+**Explore further** — See [linear restoring forces](https://quadriviumpress.com/variationalPrinciples/ch-03-linear-oscillators/) in *Variational Principles in Classical Mechanics*.
 
 (check-07)=
 ## Before you move on

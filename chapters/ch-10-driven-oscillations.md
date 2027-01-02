@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-10) · [Problem set 7](../problems/set-07.md) · [Before you move on](#check-10)
+[Chapter summary](#summary-10) · [Problem set 7](../problems/set-07.md) · [Resolving a resonance peak](#worked-10) · [Before you move on](#check-10)
 
 +++
 
@@ -494,6 +494,27 @@ Two runs have the same sinusoidal drive and positive damping but different initi
 
 Subtract the equations. The drive cancels, leaving a free damped oscillator for the difference. Its amplitude decays to zero.
 ```
+
+(worked-10)=
+## Resolving a resonance peak
+
+**Quick reference** — A uniform frequency scan with step $\Delta f$ has $(f_{\max}-f_{\min})/\Delta f$ intervals when the endpoints fall on the grid.
+
+```{admonition} Worked example
+**Problem** — How many runs sample 9 to 11 Hz in 0.05 Hz steps, including both endpoints?
+
+**Strategy** — Count intervals first and then add the starting point.
+
+**Solution** — There are $2/0.05=40$ intervals and 41 runs.
+
+**Check** — The last frequency is $9+40(0.05)=11$ Hz.
+```
+
+```{warning} Common mistake
+A coarse scan can miss a narrow peak. Halve the spacing near the largest response and check whether its location shifts.
+```
+
+**Explore further** — See [damping and resonance width](https://quadriviumpress.com/physicsOfWaves/ch-02-forced-oscillation-and-resonance/) in *The Physics of Waves*.
 
 (check-10)=
 ## Before you move on

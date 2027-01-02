@@ -20,7 +20,7 @@ numbering:
 
 +++ { "tags": ["no-pdf"] }
 
-[Chapter summary](#summary-02) · [Problem set 1](../problems/set-01.md) · [Before you move on](#check-02)
+[Chapter summary](#summary-02) · [Problem set 1](../problems/set-01.md) · [One Euler step](#worked-02) · [Before you move on](#check-02)
 
 +++
 
@@ -427,6 +427,27 @@ A cart starts at $x=2$ m with $v=3$ m/s and constant acceleration $-4$ m/s$^2$. 
 
 The position becomes $2+3(0.5)=3.5$ m and the velocity becomes $3-4(0.5)=1$ m/s. Using the new velocity in the position update would give a different method.
 ```
+
+(worked-02)=
+## One Euler step
+
+**Quick reference** — Forward Euler uses the initial slopes, $x_{n+1}=x_n+v_n\Delta t$ and $v_{n+1}=v_n+a_n\Delta t$.
+
+```{admonition} Worked example
+**Problem** — A cart starts at 2 m with velocity 3 m/s and constant acceleration 4 m/s². Take a 0.1 s step.
+
+**Strategy** — Save the initial velocity before updating either variable.
+
+**Solution** — The new position is $2+3(0.1)=2.30$ m and the new velocity is $3+4(0.1)=3.4$ m/s.
+
+**Check** — The exact position is 2.32 m. The 0.02 m difference equals the omitted acceleration term.
+```
+
+```{warning} Common mistake
+Using the updated velocity for position gives 2.34 m. That update follows a different integration rule.
+```
+
+**Explore further** — See [constant acceleration](https://quadriviumpress.com/universityPhysicsIClassicalMechanics/ch-02-acceleration/) in *University Physics I: Classical Mechanics*.
 
 (check-02)=
 ## Before you move on

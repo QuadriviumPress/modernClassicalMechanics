@@ -12,6 +12,8 @@ Students who know introductory mechanics and calculus can use the notebooks to c
 
 Begin with [Chapter 1, Introduction to Classical Mechanics](chapters/ch-01-classical-mechanics.md), or use the [preface](front/preface.md) to find a chapter and its [problem set](#course-homework).
 
+**Worked examples** · [One Euler step](chapters/ch-02-computing-and-mathematics.md#worked-02) · [Testing stability by curvature](chapters/ch-07-equilibrium-and-stability.md#worked-07) · [Resolving a resonance peak](chapters/ch-10-driven-oscillations.md#worked-10)
+
 ## Quick review
 
 Try each question before opening it. Follow the link inside to review the topic.
